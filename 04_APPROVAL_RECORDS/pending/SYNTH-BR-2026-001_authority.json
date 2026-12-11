@@ -1,0 +1,16 @@
+{
+  "budget_request_id": "SYNTH-BR-2026-001",
+  "threshold_category": "THRESHOLD-02",
+  "expenditure_category": "Programme-level expenditure",
+  "monetary_ceiling": "TO BE DETERMINED BY JPAIS LEADERSHIP",
+  "proposed_authority_level": "Level_1",
+  "required_review_functions": [
+    "D01 Strategic Planning",
+    "D03 Finance, Budgeting & Resource Management",
+    "D04 Legal, Ethics & Regulatory Compliance"
+  ],
+  "approving_authority": "TO BE DETERMINED BY JPAIS LEADERSHIP (Proposed: Level 1)",
+  "authority_threshold_status": "TO BE DETERMINED BY JPAIS LEADERSHIP",
+  "gate_7_authority_verification": "REQUIRES HUMAN AUTHORITY CONFIRMATION",
+  "gate_8_executive_decision": "PENDING HUMAN DECISION"
+}

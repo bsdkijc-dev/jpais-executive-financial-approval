@@ -1,0 +1,64 @@
+# JPAIS Executive Financial Scoring Rubric v1.0
+# Status: PROPOSED (Requires JPAIS Leadership Approval)
+
+scale:
+  min: 0
+  max: 5
+
+dimensions:
+  - id: "strategic_alignment"
+    name: "Strategic Alignment"
+    weight: 15
+    description: "Alignment with JPAIS institutional objectives and approved programme priorities."
+  - id: "necessity_justification"
+    name: "Necessity and Problem Justification"
+    weight: 10
+    description: "Evidence that the proposed expenditure is genuinely required."
+  - id: "programme_technical_feasibility"
+    name: "Programme and Technical Feasibility"
+    weight: 10
+    description: "Implementation readiness, internal capability, dependencies, and deliverable feasibility."
+  - id: "cost_reasonableness"
+    name: "Cost Reasonableness"
+    weight: 15
+    description: "Transparency, arithmetic accuracy, and verification of unit costs."
+  - id: "value_for_money"
+    name: "Value for Money and Resource Efficiency"
+    weight: 15
+    description: "Expected benefits vs. cost and evaluation of zero-cost/open-source/shared alternatives."
+  - id: "expected_outputs_outcomes"
+    name: "Expected Outputs and Outcomes"
+    weight: 10
+    description: "Measurable deliverables, beneficiaries, and institutional contribution."
+  - id: "financial_sustainability"
+    name: "Financial Sustainability"
+    weight: 10
+    description: "Ability to sustain ongoing operating/maintenance costs and future commitments."
+  - id: "legal_compliance_risk"
+    name: "Legal, Compliance and Risk Readiness"
+    weight: 10
+    description: "Contractual, regulatory, data protection, IP, cybersecurity, and conflict-of-interest controls."
+  - id: "documentation_completeness"
+    name: "Documentation Completeness"
+    weight: 5
+    description: "Availability and quality of required supporting documents and evidence."
+
+thresholds:
+  status: "PROPOSED"
+  bands:
+    - min: 85
+      max: 100
+      label: "Strong proposal"
+      advisory_action: "RECOMMEND APPROVAL"
+    - min: 70
+      max: 84.99
+      label: "Generally suitable, potentially subject to conditions"
+      advisory_action: "RECOMMEND APPROVAL WITH CONDITIONS"
+    - min: 55
+      max: 69.99
+      label: "Material revision required"
+      advisory_action: "RETURN FOR REVISION"
+    - min: 0
+      max: 54.99
+      label: "Not recommended in current form"
+      advisory_action: "DO NOT RECOMMEND"

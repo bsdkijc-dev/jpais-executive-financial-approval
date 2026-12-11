@@ -1,0 +1,74 @@
+{
+  "budget_request_id": "SYNTH-BR-2026-005",
+  "is_synthetic": true,
+  "programme_id": "SYNTH-PROG-SEC-05",
+  "activity_id": "SYNTH-ACT-005",
+  "programme_title": "[SYNTHETIC] Independent Cybersecurity & Audit Trail Penetration Test",
+  "requesting_division": "D10",
+  "expenditure_category": "Operational expenditure",
+  "strategic_objective": "Verify localhost binding, access controls, and SQLite audit log integrity.",
+  "submission_date": "2026-12-08",
+  "requested_amount_idr": 15000000,
+  "proposed_funding_source": "Oversight & Security Reserve (Provisional)",
+  "funding_source_status": "VERIFIED",
+  "implementation_start": "2027-02-01",
+  "implementation_end": "2027-02-28",
+  "requested_decision_date": "2027-01-15",
+  "threshold_category": "THRESHOLD-02",
+  "mandatory_commitment": true,
+  "urgency": "High",
+  "beneficiaries_count": 30,
+  "pre_committed": false,
+  "conflict_of_interest_declared": false,
+  "prior_approved_budget_idr": 15000000,
+  "recurring_annual_cost_idr": 0,
+  "open_source_alternative_evaluated": true,
+  "zero_cost_option_viable": false,
+  "procurement_method": "Competitive 3-Quote Independent Security Assessor",
+  "acceptance_criteria_defined": true,
+  "submitted_documents": [
+    "Budget Proposal Form",
+    "Itemised Cost Breakdown",
+    "Strategic Alignment Statement",
+    "Deliverables and Timeline Schedule",
+    "Verified Price Evidence / Vendor Quotes",
+    "Risk & Compliance Self-Assessment",
+    "Zero-Cost / Open-Source Alternatives Analysis"
+  ],
+  "line_items": [
+    {
+      "item_id": "LI-010",
+      "description": "Independent Security & Access Control Audit (5 Mandays)",
+      "quantity": 5,
+      "unit": "manday",
+      "unit_cost_idr": 3000000,
+      "total_cost_idr": 15000000,
+      "has_price_evidence": true,
+      "in_scope": true,
+      "is_recurring": false
+    }
+  ],
+  "deliverables": [
+    {
+      "deliverable_id": "DEL-005",
+      "description": "Independent Security & Audit Trail Verification Report",
+      "measurable_kpi": "0 critical unmitigated vulnerabilities; signed audit report",
+      "due_date": "2027-02-28"
+    }
+  ],
+  "dimension_scores": {
+    "strategic_alignment": 5,
+    "necessity_justification": 5,
+    "programme_technical_feasibility": 4,
+    "cost_reasonableness": 4,
+    "value_for_money": 4,
+    "expected_outputs_outcomes": 5,
+    "financial_sustainability": 4,
+    "legal_compliance_risk": 5,
+    "documentation_completeness": 5
+  },
+  "division_name": "Monitoring, Evaluation, Risk & Internal Audit",
+  "registration_status": "UNDER REVIEW",
+  "human_approval_status": "PENDING HUMAN DECISION",
+  "governance_note": "PROVISIONAL: Registered by JPAIS-GAA04; not approved."
+}

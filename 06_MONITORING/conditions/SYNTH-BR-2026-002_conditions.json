@@ -1,0 +1,19 @@
+{
+  "budget_request_id": "SYNTH-BR-2026-002",
+  "decision_status": "PENDING HUMAN DECISION",
+  "conditions_total": 2,
+  "conditions_satisfied": 0,
+  "gate_9_expenditure_clearance": "NOT CLEARED FOR EXPENDITURE",
+  "conditions": [
+    {
+      "condition_id": "COND-SYNTH-BR-2026-002-01",
+      "description": "Missing Verified Price Evidence / Vendor Quotes.",
+      "status": "PENDING"
+    },
+    {
+      "condition_id": "COND-SYNTH-BR-2026-002-02",
+      "description": "Missing Zero-Cost / Open-Source Alternatives Analysis.",
+      "status": "PENDING"
+    }
+  ]
+}

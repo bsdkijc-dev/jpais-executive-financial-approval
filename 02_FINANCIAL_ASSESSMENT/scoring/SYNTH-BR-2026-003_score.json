@@ -1,0 +1,73 @@
+{
+  "budget_request_id": "SYNTH-BR-2026-003",
+  "weighted_score": 27.0,
+  "interpretation_band": "Not recommended in current form",
+  "score_advisory_action": "DO NOT RECOMMEND",
+  "threshold_status": "PROPOSED",
+  "advisory_disclaimer": "Scoring is advisory only; mandatory gates and human authority override.",
+  "dimension_breakdown": [
+    {
+      "dimension_id": "strategic_alignment",
+      "dimension_name": "Strategic Alignment",
+      "score": 2.0,
+      "weight": 15.0,
+      "weighted_points": 6.0
+    },
+    {
+      "dimension_id": "necessity_justification",
+      "dimension_name": "Necessity and Problem Justification",
+      "score": 1.0,
+      "weight": 10.0,
+      "weighted_points": 2.0
+    },
+    {
+      "dimension_id": "programme_technical_feasibility",
+      "dimension_name": "Programme and Technical Feasibility",
+      "score": 3.0,
+      "weight": 10.0,
+      "weighted_points": 6.0
+    },
+    {
+      "dimension_id": "cost_reasonableness",
+      "dimension_name": "Cost Reasonableness",
+      "score": 1.0,
+      "weight": 15.0,
+      "weighted_points": 3.0
+    },
+    {
+      "dimension_id": "value_for_money",
+      "dimension_name": "Value for Money and Resource Efficiency",
+      "score": 1.0,
+      "weight": 15.0,
+      "weighted_points": 3.0
+    },
+    {
+      "dimension_id": "expected_outputs_outcomes",
+      "dimension_name": "Expected Outputs and Outcomes",
+      "score": 1.0,
+      "weight": 10.0,
+      "weighted_points": 2.0
+    },
+    {
+      "dimension_id": "financial_sustainability",
+      "dimension_name": "Financial Sustainability",
+      "score": 1.0,
+      "weight": 10.0,
+      "weighted_points": 2.0
+    },
+    {
+      "dimension_id": "legal_compliance_risk",
+      "dimension_name": "Legal, Compliance and Risk Readiness",
+      "score": 1.0,
+      "weight": 10.0,
+      "weighted_points": 2.0
+    },
+    {
+      "dimension_id": "documentation_completeness",
+      "dimension_name": "Documentation Completeness",
+      "score": 1.0,
+      "weight": 5.0,
+      "weighted_points": 1.0
+    }
+  ]
+}

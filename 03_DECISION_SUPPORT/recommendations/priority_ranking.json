@@ -1,0 +1,72 @@
+[
+  {
+    "budget_request_id": "SYNTH-BR-2026-004",
+    "programme": "[SYNTHETIC] Judicial Data Governance & Privacy Compliance Workshop",
+    "requested_budget_idr": 9500000,
+    "strategic_value": "High",
+    "urgency": "High",
+    "feasibility": "High",
+    "risk": "LOW",
+    "weighted_score": 97.0,
+    "priority_category": "Mandatory Institutional Commitment",
+    "tier_rank": 1,
+    "recommendation": "RECOMMEND APPROVAL",
+    "funding_note": "Priority ranking is advisory; higher rank does not auto-fund."
+  },
+  {
+    "budget_request_id": "SYNTH-BR-2026-005",
+    "programme": "[SYNTHETIC] Independent Cybersecurity & Audit Trail Penetration Test",
+    "requested_budget_idr": 15000000,
+    "strategic_value": "High",
+    "urgency": "High",
+    "feasibility": "High",
+    "risk": "LOW",
+    "weighted_score": 90.0,
+    "priority_category": "Mandatory Institutional Commitment",
+    "tier_rank": 1,
+    "recommendation": "RECOMMEND APPROVAL",
+    "funding_note": "Priority ranking is advisory; higher rank does not auto-fund."
+  },
+  {
+    "budget_request_id": "SYNTH-BR-2026-001",
+    "programme": "[SYNTHETIC] Local LLM & Vector Index Expansion on Dell Precision 7540",
+    "requested_budget_idr": 18500000,
+    "strategic_value": "High",
+    "urgency": "High",
+    "feasibility": "High",
+    "risk": "LOW",
+    "weighted_score": 93.0,
+    "priority_category": "Critical Enabling Investment",
+    "tier_rank": 2,
+    "recommendation": "RECOMMEND APPROVAL",
+    "funding_note": "Priority ranking is advisory; higher rank does not auto-fund."
+  },
+  {
+    "budget_request_id": "SYNTH-BR-2026-002",
+    "programme": "[SYNTHETIC] Judicial Contempt-of-Court & Transparency Policy Monograph",
+    "requested_budget_idr": 12000000,
+    "strategic_value": "High",
+    "urgency": "Medium",
+    "feasibility": "High",
+    "risk": "MEDIUM",
+    "weighted_score": 79.0,
+    "priority_category": "High-Value Discretionary Programme",
+    "tier_rank": 3,
+    "recommendation": "RECOMMEND APPROVAL WITH CONDITIONS",
+    "funding_note": "Priority ranking is advisory; higher rank does not auto-fund."
+  },
+  {
+    "budget_request_id": "SYNTH-BR-2026-003",
+    "programme": "[SYNTHETIC] Proprietary Cloud AI API & SaaS Subscription Renewal",
+    "requested_budget_idr": 48000000,
+    "strategic_value": "Low",
+    "urgency": "Low",
+    "feasibility": "Medium",
+    "risk": "CRITICAL",
+    "weighted_score": 27.0,
+    "priority_category": "Low-Priority / Unready Proposal",
+    "tier_rank": 5,
+    "recommendation": "RETURN FOR REVISION",
+    "funding_note": "Priority ranking is advisory; higher rank does not auto-fund."
+  }
+]

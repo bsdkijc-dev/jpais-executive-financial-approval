@@ -1,0 +1,14 @@
+{
+  "budget_request_id": "SYNTH-BR-2026-004",
+  "decision_status": "PENDING HUMAN DECISION",
+  "conditions_total": 1,
+  "conditions_satisfied": 0,
+  "gate_9_expenditure_clearance": "NOT CLEARED FOR EXPENDITURE",
+  "conditions": [
+    {
+      "condition_id": "COND-SYNTH-BR-2026-004-01",
+      "description": "Maintain milestone-based delivery verification before final payment.",
+      "status": "PENDING"
+    }
+  ]
+}

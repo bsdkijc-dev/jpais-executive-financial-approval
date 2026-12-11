@@ -1,0 +1,90 @@
+{
+  "panel_1_budget_request_overview": {
+    "total_requests": 5,
+    "under_review": 5,
+    "awaiting_decision": 5,
+    "approved": 0,
+    "deferred": 0,
+    "rejected": 0,
+    "returned_for_revision": 1
+  },
+  "panel_2_financial_overview": {
+    "total_requested_idr": 103000000.0,
+    "total_assessed_idr": 91000000.0,
+    "total_approved_idr": "NOT VERIFIED / PENDING HUMAN DECISION",
+    "total_committed_idr": 0.0,
+    "actual_expenditure_idr": 0.0,
+    "remaining_approved_allocation": "NOT APPLICABLE",
+    "unfunded_requests": 1
+  },
+  "panel_3_strategic_priority": {
+    "high_priority": 3,
+    "medium_priority": 1,
+    "low_priority": 1,
+    "critical_institutional_commitments": 2
+  },
+  "panel_4_risk_overview": {
+    "critical_financial_risks": 1,
+    "high_risk_requests": 1,
+    "unresolved_red_flags": 13,
+    "outstanding_approval_conditions": 6
+  },
+  "panel_5_executive_decision_queue": [
+    {
+      "budget_request_id": "SYNTH-BR-2026-001",
+      "required_decision_maker": "TO BE DETERMINED BY JPAIS LEADERSHIP (Proposed: Level 1)",
+      "requested_decision_date": "2026-12-14",
+      "missing_evidence": [],
+      "recommended_action": "RECOMMEND APPROVAL"
+    },
+    {
+      "budget_request_id": "SYNTH-BR-2026-002",
+      "required_decision_maker": "TO BE DETERMINED BY JPAIS LEADERSHIP (Proposed: Level 1)",
+      "requested_decision_date": "2026-12-20",
+      "missing_evidence": [
+        "Missing Verified Price Evidence / Vendor Quotes.",
+        "Missing Zero-Cost / Open-Source Alternatives Analysis."
+      ],
+      "recommended_action": "RECOMMEND APPROVAL WITH CONDITIONS"
+    },
+    {
+      "budget_request_id": "SYNTH-BR-2026-003",
+      "required_decision_maker": "Institutional Leadership (Level 1) — Reserved Matter",
+      "requested_decision_date": "2026-12-08",
+      "missing_evidence": [
+        "Missing Verified Price Evidence / Vendor Quotes.",
+        "Missing Risk & Compliance Self-Assessment.",
+        "Missing Zero-Cost / Open-Source Alternatives Analysis.",
+        "No measurable deliverables defined."
+      ],
+      "recommended_action": "RETURN FOR REVISION"
+    },
+    {
+      "budget_request_id": "SYNTH-BR-2026-004",
+      "required_decision_maker": "TO BE DETERMINED BY JPAIS LEADERSHIP (Proposed: Level 1 or Delegated Level 2)",
+      "requested_decision_date": "2027-01-05",
+      "missing_evidence": [],
+      "recommended_action": "RECOMMEND APPROVAL"
+    },
+    {
+      "budget_request_id": "SYNTH-BR-2026-005",
+      "required_decision_maker": "TO BE DETERMINED BY JPAIS LEADERSHIP (Proposed: Level 1)",
+      "requested_decision_date": "2027-01-15",
+      "missing_evidence": [],
+      "recommended_action": "RECOMMEND APPROVAL"
+    }
+  ],
+  "panel_6_programme_performance": {
+    "approved_deliverables": 0,
+    "completed_deliverables": 0,
+    "delayed_deliverables": 0,
+    "budget_utilisation_pct": 0.0,
+    "note": "No expenditure approved yet; synthetic baseline only."
+  },
+  "panel_7_governance_compliance": {
+    "authority_verification": "PROVISIONAL (Thresholds Pending Leadership Approval)",
+    "raci_completeness": "PROPOSED (Aligned with JPAIS-GAA02)",
+    "financial_documentation_completeness_pct": 80.0,
+    "approval_traceability": "100% Audit-Logged (JSONL + SQLite)"
+  }
+}

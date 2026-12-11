@@ -1,0 +1,11 @@
+{
+  "budget_request_id": "SYNTH-BR-2026-002",
+  "completeness_status": "COMPLETE WITH OBSERVATIONS",
+  "gate_1_administrative_readiness": "PASS",
+  "missing_standard_documents": [],
+  "observations": [
+    "Missing Verified Price Evidence / Vendor Quotes.",
+    "Missing Zero-Cost / Open-Source Alternatives Analysis."
+  ],
+  "submitted_count": 5
+}

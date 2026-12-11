@@ -1,0 +1,16 @@
+{
+  "budget_request_id": "SYNTH-BR-2026-003",
+  "completeness_status": "RETURN FOR REVISION",
+  "gate_1_administrative_readiness": "FAIL",
+  "missing_standard_documents": [
+    "Deliverables and Timeline Schedule",
+    "Strategic Alignment Statement"
+  ],
+  "observations": [
+    "Missing Verified Price Evidence / Vendor Quotes.",
+    "Missing Risk & Compliance Self-Assessment.",
+    "Missing Zero-Cost / Open-Source Alternatives Analysis.",
+    "No measurable deliverables defined."
+  ],
+  "submitted_count": 2
+}

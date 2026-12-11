@@ -1,0 +1,11 @@
+{
+  "budget_request_id": "SYNTH-BR-2026-001",
+  "strategic_objective": "Strengthen sovereign local-first judicial AI inference without external cloud APIs.",
+  "strategic_alignment_score": 5,
+  "necessity_score": 4,
+  "strategic_value_rating": "High",
+  "urgency": "High",
+  "beneficiaries_count": 25,
+  "mandatory_commitment": false,
+  "gate_2_strategic_necessity": "PASS"
+}

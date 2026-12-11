@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JPAIS-GAA04 | Executive Financial Approval Intelligence Engine v1.0</title>
+  <style>
+    :root {
+      --navy: #0f2537;
+      --slate: #334e68;
+      --accent: #1d6fa5;
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --border: #d9e2ec;
+      --warn-bg: #fff8e6;
+      --warn-border: #d97706;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: #102a43;
+      margin: 0;
+      line-height: 1.6;
+    }
+    header {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 0.5rem; font-size: 1.9rem; }
+    header p { margin: 0; color: #bcccdc; font-size: 1rem; }
+    main { max-width: 1040px; margin: 2rem auto; padding: 0 1.25rem; }
+    .banner {
+      background: var(--warn-bg);
+      border-left: 4px solid var(--warn-border);
+      padding: 1rem 1.25rem;
+      border-radius: 6px;
+      margin-bottom: 1.5rem;
+      font-size: 0.95rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+    }
+    .kpi-label { font-size: 0.8rem; text-transform: uppercase; color: var(--slate); letter-spacing: 0.04em; }
+    .kpi-value { font-size: 1.5rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--card);
+      border: 1px solid var(--border);
+      margin-bottom: 2rem;
+      font-size: 0.92rem;
+    }
+    th, td { padding: 0.75rem 0.9rem; border-bottom: 1px solid var(--border); text-align: left; }
+    th { background: var(--navy); color: #ffffff; font-weight: 600; }
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: #e6eff7;
+      color: var(--navy);
+    }
+    footer { text-align: center; color: #627d98; font-size: 0.85rem; padding: 2rem 1rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>JPAIS-GAA04 — Executive Financial Approval Intelligence Engine v1.0</h1>
+    <p>Judicial Policy and AI System (JPAIS) · Human-in-Command · Zero-Additional-Cost-First · Local-First</p>
+  </header>
+  <main>
+    <div class="banner">
+      <strong>Governance Notice (PROPOSED Baseline):</strong> All records below use the <code>[SYNTHETIC]</code> demonstration dataset (<code>SYNTH-BR-2026-001</code> to <code>005</code>). Human sign-off fields remain blank (<code>PENDING_HUMAN_DECISION</code>) and <code>THRESHOLD-01</code>–<code>THRESHOLD-05</code> remain <code>TO BE DETERMINED BY JPAIS LEADERSHIP</code>.
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <div class="kpi-label">Synthetic Requests</div>
+        <div class="kpi-value">5</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Scenario A (Full Requested)</div>
+        <div class="kpi-value">IDR 103,000,000</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Scenario B (Reduced Scope)</div>
+        <div class="kpi-value">IDR 63,700,000</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Approved Expenditure</div>
+        <div class="kpi-value">IDR 0 (Pending Human)</div>
+      </div>
+    </div>
+
+    <h2>Synthetic Portfolio Scoring Summary</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Request ID</th>
+          <th>Programme Title</th>
+          <th>Requested (IDR)</th>
+          <th>Weighted Score</th>
+          <th>Advisory Band</th>
+          <th>Human Decision</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>SYNTH-BR-2026-004</td>
+          <td>[SYNTHETIC] Judicial Data Governance &amp; Privacy Compliance</td>
+          <td>9,500,000</td>
+          <td>97.00</td>
+          <td><span class="badge">Strong proposal</span></td>
+          <td>PENDING_HUMAN_DECISION</td>
+        </tr>
+        <tr>
+          <td>SYNTH-BR-2026-001</td>
+          <td>[SYNTHETIC] Local LLM &amp; Vector Index Expansion on Existing Hardware</td>
+          <td>18,500,000</td>
+          <td>93.00</td>
+          <td><span class="badge">Strong proposal</span></td>
+          <td>PENDING_HUMAN_DECISION</td>
+        </tr>
+        <tr>
+          <td>SYNTH-BR-2026-005</td>
+          <td>[SYNTHETIC] Independent Cybersecurity &amp; Audit Trail Review</td>
+          <td>15,000,000</td>
+          <td>90.00</td>
+          <td><span class="badge">Strong proposal</span></td>
+          <td>PENDING_HUMAN_DECISION</td>
+        </tr>
+        <tr>
+          <td>SYNTH-BR-2026-002</td>
+          <td>[SYNTHETIC] Judicial Contempt-of-Court &amp; Transparency Pilot</td>
+          <td>12,000,000</td>
+          <td>79.00</td>
+          <td><span class="badge">Suitable with conditions</span></td>
+          <td>PENDING_HUMAN_DECISION</td>
+        </tr>
+        <tr>
+          <td>SYNTH-BR-2026-003</td>
+          <td>[SYNTHETIC] Proprietary Cloud AI API &amp; SaaS Subscription</td>
+          <td>48,000,000</td>
+          <td>27.00</td>
+          <td><span class="badge">Not recommended</span></td>
+          <td>PENDING_HUMAN_DECISION</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Architecture &amp; Local Execution</h2>
+    <div class="card">
+      <p>Run the 14-script automation pipeline, pytest suite (5/5 passing), and local-first 7-panel Streamlit dashboard:</p>
+      <pre><code>python3 07_AUTOMATION/scripts/run_executive_financial_assessment.py
+pytest -v 07_AUTOMATION/tests/test_financial_engine.py
+streamlit run 08_DASHBOARD/app.py --server.address 127.0.0.1 --server.port 8501</code></pre>
+    </div>
+  </main>
+  <footer>
+    JPAIS-GAA04 v1.0 · Decision Support Only · Never Autonomously Approves Budgets
+  </footer>
+</body>
+</html>

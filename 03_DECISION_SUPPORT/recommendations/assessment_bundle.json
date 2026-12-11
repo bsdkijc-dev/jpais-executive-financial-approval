@@ -1,0 +1,1469 @@
+[
+  {
+    "request": {
+      "budget_request_id": "SYNTH-BR-2026-001",
+      "is_synthetic": true,
+      "programme_id": "SYNTH-PROG-AI-01",
+      "activity_id": "SYNTH-ACT-001",
+      "programme_title": "[SYNTHETIC] Local LLM & Vector Index Expansion on Dell Precision 7540",
+      "requesting_division": "D05",
+      "expenditure_category": "Technology and AI development expenditure",
+      "strategic_objective": "Strengthen sovereign local-first judicial AI inference without external cloud APIs.",
+      "submission_date": "2026-12-01",
+      "requested_amount_idr": 18500000,
+      "proposed_funding_source": "Internal Capital Allocation (Provisional)",
+      "funding_source_status": "VERIFIED",
+      "implementation_start": "2026-12-15",
+      "implementation_end": "2027-02-28",
+      "requested_decision_date": "2026-12-14",
+      "threshold_category": "THRESHOLD-02",
+      "mandatory_commitment": false,
+      "urgency": "High",
+      "beneficiaries_count": 25,
+      "pre_committed": false,
+      "conflict_of_interest_declared": false,
+      "prior_approved_budget_idr": 18500000,
+      "recurring_annual_cost_idr": 0,
+      "open_source_alternative_evaluated": true,
+      "zero_cost_option_viable": false,
+      "procurement_method": "Direct Local Hardware Upgrade (3 Vendor Quotes Attached)",
+      "acceptance_criteria_defined": true,
+      "submitted_documents": [
+        "Budget Proposal Form",
+        "Itemised Cost Breakdown",
+        "Strategic Alignment Statement",
+        "Deliverables and Timeline Schedule",
+        "Verified Price Evidence / Vendor Quotes",
+        "Risk & Compliance Self-Assessment",
+        "Zero-Cost / Open-Source Alternatives Analysis"
+      ],
+      "line_items": [
+        {
+          "item_id": "LI-001",
+          "description": "2TB NVMe Enterprise SSD Upgrade for Local Qdrant & Neo4j Storage",
+          "quantity": 2,
+          "unit": "unit",
+          "unit_cost_idr": 4500000,
+          "total_cost_idr": 9000000,
+          "has_price_evidence": true,
+          "in_scope": true,
+          "is_recurring": false
+        },
+        {
+          "item_id": "LI-002",
+          "description": "UPS Battery Backup 1500VA for Workstation & Local Server",
+          "quantity": 1,
+          "unit": "unit",
+          "unit_cost_idr": 6500000,
+          "total_cost_idr": 6500000,
+          "has_price_evidence": true,
+          "in_scope": true,
+          "is_recurring": false
+        },
+        {
+          "item_id": "LI-003",
+          "description": "External Encrypted Cold-Backup HDD 8TB",
+          "quantity": 1,
+          "unit": "unit",
+          "unit_cost_idr": 3000000,
+          "total_cost_idr": 3000000,
+          "has_price_evidence": true,
+          "in_scope": true,
+          "is_recurring": false
+        }
+      ],
+      "deliverables": [
+        {
+          "deliverable_id": "DEL-001",
+          "description": "Expanded local Qdrant/Neo4j storage capacity with automated encrypted backup",
+          "measurable_kpi": "Storage capacity >= 4TB NVMe + 100% weekly backup verification",
+          "due_date": "2027-01-31"
+        }
+      ],
+      "dimension_scores": {
+        "strategic_alignment": 5,
+        "necessity_justification": 4,
+        "programme_technical_feasibility": 5,
+        "cost_reasonableness": 5,
+        "value_for_money": 4,
+        "expected_outputs_outcomes": 4,
+        "financial_sustainability": 5,
+        "legal_compliance_risk": 5,
+        "documentation_completeness": 5
+      },
+      "division_name": "Technology, AI & Infrastructure Engineering",
+      "registration_status": "UNDER REVIEW",
+      "human_approval_status": "PENDING HUMAN DECISION",
+      "governance_note": "PROVISIONAL: Registered by JPAIS-GAA04; not approved."
+    },
+    "completeness": {
+      "budget_request_id": "SYNTH-BR-2026-001",
+      "completeness_status": "COMPLETE",
+      "gate_1_administrative_readiness": "PASS",
+      "missing_standard_documents": [],
+      "observations": [],
+      "submitted_count": 7
+    },
+    "strategic": {
+      "budget_request_id": "SYNTH-BR-2026-001",
+      "strategic_objective": "Strengthen sovereign local-first judicial AI inference without external cloud APIs.",
+      "strategic_alignment_score": 5,
+      "necessity_score": 4,
+      "strategic_value_rating": "High",
+      "urgency": "High",
+      "beneficiaries_count": 25,
+      "mandatory_commitment": false,
+      "gate_2_strategic_necessity": "PASS"
+    },
+    "financial": {
+      "budget_request_id": "SYNTH-BR-2026-001",
+      "requested_amount_idr": 18500000.0,
+      "assessed_amount_idr": 18500000.0,
+      "verified_cost_evidence_idr": 18500000.0,
+      "unverified_cost_idr": 0.0,
+      "out_of_scope_cost_idr": 0.0,
+      "evidence_coverage_pct": 100.0,
+      "funding_source_status": "VERIFIED",
+      "recurring_annual_cost_idr": 0.0,
+      "arithmetic_errors": [],
+      "gate_4_financial_integrity": "PASS"
+    },
+    "score": {
+      "budget_request_id": "SYNTH-BR-2026-001",
+      "weighted_score": 93.0,
+      "interpretation_band": "Strong proposal",
+      "score_advisory_action": "RECOMMEND APPROVAL",
+      "threshold_status": "PROPOSED",
+      "advisory_disclaimer": "Scoring is advisory only; mandatory gates and human authority override.",
+      "dimension_breakdown": [
+        {
+          "dimension_id": "strategic_alignment",
+          "dimension_name": "Strategic Alignment",
+          "score": 5.0,
+          "weight": 15.0,
+          "weighted_points": 15.0
+        },
+        {
+          "dimension_id": "necessity_justification",
+          "dimension_name": "Necessity and Problem Justification",
+          "score": 4.0,
+          "weight": 10.0,
+          "weighted_points": 8.0
+        },
+        {
+          "dimension_id": "programme_technical_feasibility",
+          "dimension_name": "Programme and Technical Feasibility",
+          "score": 5.0,
+          "weight": 10.0,
+          "weighted_points": 10.0
+        },
+        {
+          "dimension_id": "cost_reasonableness",
+          "dimension_name": "Cost Reasonableness",
+          "score": 5.0,
+          "weight": 15.0,
+          "weighted_points": 15.0
+        },
+        {
+          "dimension_id": "value_for_money",
+          "dimension_name": "Value for Money and Resource Efficiency",
+          "score": 4.0,
+          "weight": 15.0,
+          "weighted_points": 12.0
+        },
+        {
+          "dimension_id": "expected_outputs_outcomes",
+          "dimension_name": "Expected Outputs and Outcomes",
+          "score": 4.0,
+          "weight": 10.0,
+          "weighted_points": 8.0
+        },
+        {
+          "dimension_id": "financial_sustainability",
+          "dimension_name": "Financial Sustainability",
+          "score": 5.0,
+          "weight": 10.0,
+          "weighted_points": 10.0
+        },
+        {
+          "dimension_id": "legal_compliance_risk",
+          "dimension_name": "Legal, Compliance and Risk Readiness",
+          "score": 5.0,
+          "weight": 10.0,
+          "weighted_points": 10.0
+        },
+        {
+          "dimension_id": "documentation_completeness",
+          "dimension_name": "Documentation Completeness",
+          "score": 5.0,
+          "weight": 5.0,
+          "weighted_points": 5.0
+        }
+      ]
+    },
+    "red_flags": [],
+    "scenarios": {
+      "budget_request_id": "SYNTH-BR-2026-001",
+      "programme_title": "[SYNTHETIC] Local LLM & Vector Index Expansion on Dell Precision 7540",
+      "scenarios": [
+        {
+          "scenario_id": "Scenario A",
+          "name": "Full Implementation",
+          "estimated_cost_idr": 18500000.0,
+          "cost_basis": "Requested amount",
+          "scope": "Original requested scope and full deliverable set.",
+          "benefits": "Full immediate capability delivery.",
+          "risks": "Highest financial exposure; full upfront commitment.",
+          "sustainability": "Moderate; requires full funding verification."
+        },
+        {
+          "scenario_id": "Scenario B",
+          "name": "Reduced Scope",
+          "estimated_cost_idr": 12950000.0,
+          "cost_basis": "Estimated (70% of verified in-scope items)",
+          "scope": "Minimum necessary core deliverables only; non-essential items deferred.",
+          "benefits": "Preserves essential outcomes at ~30% lower cost.",
+          "risks": "Reduced auxiliary features; requires scope-cut agreement.",
+          "sustainability": "High; lower capital draw."
+        },
+        {
+          "scenario_id": "Scenario C",
+          "name": "Phased Implementation",
+          "estimated_cost_idr": 9250000.0,
+          "cost_basis": "Estimated Phase 1 tranche (50% of in-scope items)",
+          "scope": "Stage 1 milestone-gated release; Stage 2 conditional on Phase 1 verification.",
+          "benefits": "Limits upfront exposure and enforces milestone accountability.",
+          "risks": "Longer overall delivery timeline.",
+          "sustainability": "High; milestone-gated cash flow."
+        },
+        {
+          "scenario_id": "Scenario D",
+          "name": "Zero-Additional-Cost / Internal-Resource Alternative",
+          "estimated_cost_idr": 0.0,
+          "cost_basis": "Zero-additional-cost baseline",
+          "scope": "Reuse existing Dell Precision 7540 / GEEKOM A8 hardware, open-source stack (Ollama, Qdrant, Neo4j), or defer non-essential spend.",
+          "benefits": "Zero cash outflow; strict adherence to zero-cost-first policy.",
+          "risks": "Viable only if internal capacity suffices (Partial/limited viability for hardware/external spend).",
+          "sustainability": "Maximum financial sustainability."
+        }
+      ]
+    },
+    "authority": {
+      "budget_request_id": "SYNTH-BR-2026-001",
+      "threshold_category": "THRESHOLD-02",
+      "expenditure_category": "Programme-level expenditure",
+      "monetary_ceiling": "TO BE DETERMINED BY JPAIS LEADERSHIP",
+      "proposed_authority_level": "Level_1",
+      "required_review_functions": [
+        "D01 Strategic Planning",
+        "D03 Finance, Budgeting & Resource Management",
+        "D04 Legal, Ethics & Regulatory Compliance"
+      ],
+      "approving_authority": "TO BE DETERMINED BY JPAIS LEADERSHIP (Proposed: Level 1)",
+      "authority_threshold_status": "TO BE DETERMINED BY JPAIS LEADERSHIP",
+      "gate_7_authority_verification": "REQUIRES HUMAN AUTHORITY CONFIRMATION",
+      "gate_8_executive_decision": "PENDING HUMAN DECISION"
+    },
+    "recommendation": "RECOMMEND APPROVAL",
+    "recommended_amount_idr": 18500000.0,
+    "conditions": [
+      "Maintain milestone-based delivery verification before final payment."
+    ]
+  },
+  {
+    "request": {
+      "budget_request_id": "SYNTH-BR-2026-002",
+      "is_synthetic": true,
+      "programme_id": "SYNTH-PROG-RES-02",
+      "activity_id": "SYNTH-ACT-002",
+      "programme_title": "[SYNTHETIC] Judicial Contempt-of-Court & Transparency Policy Monograph",
+      "requesting_division": "D07",
+      "expenditure_category": "Research and policy development expenditure",
+      "strategic_objective": "Publish peer-reviewed judicial policy synthesis supporting Supreme Court transparency.",
+      "submission_date": "2026-12-03",
+      "requested_amount_idr": 12000000,
+      "proposed_funding_source": "Research Grant Pool (Provisional)",
+      "funding_source_status": "VERIFIED",
+      "implementation_start": "2027-01-05",
+      "implementation_end": "2027-03-31",
+      "requested_decision_date": "2026-12-20",
+      "threshold_category": "THRESHOLD-02",
+      "mandatory_commitment": false,
+      "urgency": "Medium",
+      "beneficiaries_count": 120,
+      "pre_committed": false,
+      "conflict_of_interest_declared": false,
+      "prior_approved_budget_idr": 12000000,
+      "recurring_annual_cost_idr": 0,
+      "open_source_alternative_evaluated": true,
+      "zero_cost_option_viable": true,
+      "procurement_method": "Open-Source Publishing & Peer Review Workshop",
+      "acceptance_criteria_defined": true,
+      "submitted_documents": [
+        "Budget Proposal Form",
+        "Itemised Cost Breakdown",
+        "Strategic Alignment Statement",
+        "Deliverables and Timeline Schedule",
+        "Risk & Compliance Self-Assessment"
+      ],
+      "line_items": [
+        {
+          "item_id": "LI-004",
+          "description": "External Legal Copy-Editing & Bilingual Proofreading",
+          "quantity": 1,
+          "unit": "package",
+          "unit_cost_idr": 7000000,
+          "total_cost_idr": 7000000,
+          "has_price_evidence": true,
+          "in_scope": true,
+          "is_recurring": false
+        },
+        {
+          "item_id": "LI-005",
+          "description": "Stakeholder Validation Roundtable Logistics (Hybrid)",
+          "quantity": 1,
+          "unit": "event",
+          "unit_cost_idr": 5000000,
+          "total_cost_idr": 5000000,
+          "has_price_evidence": false,
+          "in_scope": true,
+          "is_recurring": false
+        }
+      ],
+      "deliverables": [
+        {
+          "deliverable_id": "DEL-002",
+          "description": "Open-access bilingual policy monograph and Kaggle/GitHub dataset card",
+          "measurable_kpi": "1 peer-reviewed monograph + 1 P1-approved public dataset",
+          "due_date": "2027-03-15"
+        }
+      ],
+      "dimension_scores": {
+        "strategic_alignment": 5,
+        "necessity_justification": 4,
+        "programme_technical_feasibility": 4,
+        "cost_reasonableness": 3,
+        "value_for_money": 4,
+        "expected_outputs_outcomes": 4,
+        "financial_sustainability": 4,
+        "legal_compliance_risk": 4,
+        "documentation_completeness": 3
+      },
+      "division_name": "Research, Policy & Evaluation",
+      "registration_status": "UNDER REVIEW",
+      "human_approval_status": "PENDING HUMAN DECISION",
+      "governance_note": "PROVISIONAL: Registered by JPAIS-GAA04; not approved."
+    },
+    "completeness": {
+      "budget_request_id": "SYNTH-BR-2026-002",
+      "completeness_status": "COMPLETE WITH OBSERVATIONS",
+      "gate_1_administrative_readiness": "PASS",
+      "missing_standard_documents": [],
+      "observations": [
+        "Missing Verified Price Evidence / Vendor Quotes.",
+        "Missing Zero-Cost / Open-Source Alternatives Analysis."
+      ],
+      "submitted_count": 5
+    },
+    "strategic": {
+      "budget_request_id": "SYNTH-BR-2026-002",
+      "strategic_objective": "Publish peer-reviewed judicial policy synthesis supporting Supreme Court transparency.",
+      "strategic_alignment_score": 5,
+      "necessity_score": 4,
+      "strategic_value_rating": "High",
+      "urgency": "Medium",
+      "beneficiaries_count": 120,
+      "mandatory_commitment": false,
+      "gate_2_strategic_necessity": "PASS"
+    },
+    "financial": {
+      "budget_request_id": "SYNTH-BR-2026-002",
+      "requested_amount_idr": 12000000.0,
+      "assessed_amount_idr": 12000000.0,
+      "verified_cost_evidence_idr": 7000000.0,
+      "unverified_cost_idr": 5000000.0,
+      "out_of_scope_cost_idr": 0.0,
+      "evidence_coverage_pct": 58.33,
+      "funding_source_status": "VERIFIED",
+      "recurring_annual_cost_idr": 0.0,
+      "arithmetic_errors": [],
+      "gate_4_financial_integrity": "PASS"
+    },
+    "score": {
+      "budget_request_id": "SYNTH-BR-2026-002",
+      "weighted_score": 79.0,
+      "interpretation_band": "Generally suitable, potentially subject to conditions",
+      "score_advisory_action": "RECOMMEND APPROVAL WITH CONDITIONS",
+      "threshold_status": "PROPOSED",
+      "advisory_disclaimer": "Scoring is advisory only; mandatory gates and human authority override.",
+      "dimension_breakdown": [
+        {
+          "dimension_id": "strategic_alignment",
+          "dimension_name": "Strategic Alignment",
+          "score": 5.0,
+          "weight": 15.0,
+          "weighted_points": 15.0
+        },
+        {
+          "dimension_id": "necessity_justification",
+          "dimension_name": "Necessity and Problem Justification",
+          "score": 4.0,
+          "weight": 10.0,
+          "weighted_points": 8.0
+        },
+        {
+          "dimension_id": "programme_technical_feasibility",
+          "dimension_name": "Programme and Technical Feasibility",
+          "score": 4.0,
+          "weight": 10.0,
+          "weighted_points": 8.0
+        },
+        {
+          "dimension_id": "cost_reasonableness",
+          "dimension_name": "Cost Reasonableness",
+          "score": 3.0,
+          "weight": 15.0,
+          "weighted_points": 9.0
+        },
+        {
+          "dimension_id": "value_for_money",
+          "dimension_name": "Value for Money and Resource Efficiency",
+          "score": 4.0,
+          "weight": 15.0,
+          "weighted_points": 12.0
+        },
+        {
+          "dimension_id": "expected_outputs_outcomes",
+          "dimension_name": "Expected Outputs and Outcomes",
+          "score": 4.0,
+          "weight": 10.0,
+          "weighted_points": 8.0
+        },
+        {
+          "dimension_id": "financial_sustainability",
+          "dimension_name": "Financial Sustainability",
+          "score": 4.0,
+          "weight": 10.0,
+          "weighted_points": 8.0
+        },
+        {
+          "dimension_id": "legal_compliance_risk",
+          "dimension_name": "Legal, Compliance and Risk Readiness",
+          "score": 4.0,
+          "weight": 10.0,
+          "weighted_points": 8.0
+        },
+        {
+          "dimension_id": "documentation_completeness",
+          "dimension_name": "Documentation Completeness",
+          "score": 3.0,
+          "weight": 5.0,
+          "weighted_points": 3.0
+        }
+      ]
+    },
+    "red_flags": [
+      {
+        "finding_id": "SYNTH-BR-2026-002-RF-04",
+        "budget_request_id": "SYNTH-BR-2026-002",
+        "rule_id": "RF-04",
+        "description": "Missing price evidence",
+        "severity": "MEDIUM",
+        "evidence": "Line item LI-005 ('Stakeholder Validation Roundtable Logistics (Hybrid)') lacks price evidence.",
+        "financial_implications": "Unverified 5,000,000 IDR.",
+        "risk_implications": "Cost overestimation risk.",
+        "required_action": "Attach verifiable price evidence before Gate 4 clearance.",
+        "responsible_function": "Requesting Division",
+        "resolution_status": "OPEN"
+      }
+    ],
+    "scenarios": {
+      "budget_request_id": "SYNTH-BR-2026-002",
+      "programme_title": "[SYNTHETIC] Judicial Contempt-of-Court & Transparency Policy Monograph",
+      "scenarios": [
+        {
+          "scenario_id": "Scenario A",
+          "name": "Full Implementation",
+          "estimated_cost_idr": 12000000.0,
+          "cost_basis": "Requested amount",
+          "scope": "Original requested scope and full deliverable set.",
+          "benefits": "Full immediate capability delivery.",
+          "risks": "Highest financial exposure; full upfront commitment.",
+          "sustainability": "Moderate; requires full funding verification."
+        },
+        {
+          "scenario_id": "Scenario B",
+          "name": "Reduced Scope",
+          "estimated_cost_idr": 8400000.0,
+          "cost_basis": "Estimated (70% of verified in-scope items)",
+          "scope": "Minimum necessary core deliverables only; non-essential items deferred.",
+          "benefits": "Preserves essential outcomes at ~30% lower cost.",
+          "risks": "Reduced auxiliary features; requires scope-cut agreement.",
+          "sustainability": "High; lower capital draw."
+        },
+        {
+          "scenario_id": "Scenario C",
+          "name": "Phased Implementation",
+          "estimated_cost_idr": 6000000.0,
+          "cost_basis": "Estimated Phase 1 tranche (50% of in-scope items)",
+          "scope": "Stage 1 milestone-gated release; Stage 2 conditional on Phase 1 verification.",
+          "benefits": "Limits upfront exposure and enforces milestone accountability.",
+          "risks": "Longer overall delivery timeline.",
+          "sustainability": "High; milestone-gated cash flow."
+        },
+        {
+          "scenario_id": "Scenario D",
+          "name": "Zero-Additional-Cost / Internal-Resource Alternative",
+          "estimated_cost_idr": 0.0,
+          "cost_basis": "Zero-additional-cost baseline",
+          "scope": "Reuse existing Dell Precision 7540 / GEEKOM A8 hardware, open-source stack (Ollama, Qdrant, Neo4j), or defer non-essential spend.",
+          "benefits": "Zero cash outflow; strict adherence to zero-cost-first policy.",
+          "risks": "Viable only if internal capacity suffices (Viable for this request).",
+          "sustainability": "Maximum financial sustainability."
+        }
+      ]
+    },
+    "authority": {
+      "budget_request_id": "SYNTH-BR-2026-002",
+      "threshold_category": "THRESHOLD-02",
+      "expenditure_category": "Programme-level expenditure",
+      "monetary_ceiling": "TO BE DETERMINED BY JPAIS LEADERSHIP",
+      "proposed_authority_level": "Level_1",
+      "required_review_functions": [
+        "D01 Strategic Planning",
+        "D03 Finance, Budgeting & Resource Management",
+        "D04 Legal, Ethics & Regulatory Compliance"
+      ],
+      "approving_authority": "TO BE DETERMINED BY JPAIS LEADERSHIP (Proposed: Level 1)",
+      "authority_threshold_status": "TO BE DETERMINED BY JPAIS LEADERSHIP",
+      "gate_7_authority_verification": "REQUIRES HUMAN AUTHORITY CONFIRMATION",
+      "gate_8_executive_decision": "PENDING HUMAN DECISION"
+    },
+    "recommendation": "RECOMMEND APPROVAL WITH CONDITIONS",
+    "recommended_amount_idr": 12000000.0,
+    "conditions": [
+      "Missing Verified Price Evidence / Vendor Quotes.",
+      "Missing Zero-Cost / Open-Source Alternatives Analysis."
+    ]
+  },
+  {
+    "request": {
+      "budget_request_id": "SYNTH-BR-2026-003",
+      "is_synthetic": true,
+      "programme_id": "SYNTH-PROG-OPS-03",
+      "activity_id": "SYNTH-ACT-003",
+      "programme_title": "[SYNTHETIC] Proprietary Cloud AI API & SaaS Subscription Renewal",
+      "requesting_division": "D05",
+      "expenditure_category": "Procurement and professional service expenditure",
+      "strategic_objective": "Maintain external commercial cloud LLM API access for prototyping.",
+      "submission_date": "2026-12-05",
+      "requested_amount_idr": 48000000,
+      "proposed_funding_source": "Unidentified Operational Reserve",
+      "funding_source_status": "NOT VERIFIED",
+      "implementation_start": "2026-12-10",
+      "implementation_end": "2027-12-10",
+      "requested_decision_date": "2026-12-08",
+      "threshold_category": "THRESHOLD-04",
+      "mandatory_commitment": false,
+      "urgency": "Low",
+      "beneficiaries_count": 5,
+      "pre_committed": true,
+      "conflict_of_interest_declared": false,
+      "prior_approved_budget_idr": 24000000,
+      "recurring_annual_cost_idr": 48000000,
+      "open_source_alternative_evaluated": false,
+      "zero_cost_option_viable": true,
+      "procurement_method": "Unspecified Direct Card Charge",
+      "acceptance_criteria_defined": false,
+      "submitted_documents": [
+        "Budget Proposal Form",
+        "Itemised Cost Breakdown"
+      ],
+      "line_items": [
+        {
+          "item_id": "LI-006",
+          "description": "Miscellaneous cloud services and AI tokens",
+          "quantity": 0,
+          "unit": "lumpsum",
+          "unit_cost_idr": 36000000,
+          "total_cost_idr": 36000000,
+          "has_price_evidence": false,
+          "in_scope": true,
+          "is_recurring": true
+        },
+        {
+          "item_id": "LI-007",
+          "description": "Team catering and merchandise",
+          "quantity": 1,
+          "unit": "package",
+          "unit_cost_idr": 12000000,
+          "total_cost_idr": 12000000,
+          "has_price_evidence": false,
+          "in_scope": false,
+          "is_recurring": false
+        }
+      ],
+      "deliverables": [],
+      "dimension_scores": {
+        "strategic_alignment": 2,
+        "necessity_justification": 1,
+        "programme_technical_feasibility": 3,
+        "cost_reasonableness": 1,
+        "value_for_money": 1,
+        "expected_outputs_outcomes": 1,
+        "financial_sustainability": 1,
+        "legal_compliance_risk": 1,
+        "documentation_completeness": 1
+      },
+      "division_name": "Technology, AI & Infrastructure Engineering",
+      "registration_status": "UNDER REVIEW",
+      "human_approval_status": "PENDING HUMAN DECISION",
+      "governance_note": "PROVISIONAL: Registered by JPAIS-GAA04; not approved."
+    },
+    "completeness": {
+      "budget_request_id": "SYNTH-BR-2026-003",
+      "completeness_status": "RETURN FOR REVISION",
+      "gate_1_administrative_readiness": "FAIL",
+      "missing_standard_documents": [
+        "Deliverables and Timeline Schedule",
+        "Strategic Alignment Statement"
+      ],
+      "observations": [
+        "Missing Verified Price Evidence / Vendor Quotes.",
+        "Missing Risk & Compliance Self-Assessment.",
+        "Missing Zero-Cost / Open-Source Alternatives Analysis.",
+        "No measurable deliverables defined."
+      ],
+      "submitted_count": 2
+    },
+    "strategic": {
+      "budget_request_id": "SYNTH-BR-2026-003",
+      "strategic_objective": "Maintain external commercial cloud LLM API access for prototyping.",
+      "strategic_alignment_score": 2,
+      "necessity_score": 1,
+      "strategic_value_rating": "Low",
+      "urgency": "Low",
+      "beneficiaries_count": 5,
+      "mandatory_commitment": false,
+      "gate_2_strategic_necessity": "FAIL"
+    },
+    "financial": {
+      "budget_request_id": "SYNTH-BR-2026-003",
+      "requested_amount_idr": 48000000.0,
+      "assessed_amount_idr": 36000000.0,
+      "verified_cost_evidence_idr": 0.0,
+      "unverified_cost_idr": 48000000.0,
+      "out_of_scope_cost_idr": 12000000.0,
+      "evidence_coverage_pct": 0.0,
+      "funding_source_status": "NOT VERIFIED",
+      "recurring_annual_cost_idr": 48000000.0,
+      "arithmetic_errors": [],
+      "gate_4_financial_integrity": "FAIL"
+    },
+    "score": {
+      "budget_request_id": "SYNTH-BR-2026-003",
+      "weighted_score": 27.0,
+      "interpretation_band": "Not recommended in current form",
+      "score_advisory_action": "DO NOT RECOMMEND",
+      "threshold_status": "PROPOSED",
+      "advisory_disclaimer": "Scoring is advisory only; mandatory gates and human authority override.",
+      "dimension_breakdown": [
+        {
+          "dimension_id": "strategic_alignment",
+          "dimension_name": "Strategic Alignment",
+          "score": 2.0,
+          "weight": 15.0,
+          "weighted_points": 6.0
+        },
+        {
+          "dimension_id": "necessity_justification",
+          "dimension_name": "Necessity and Problem Justification",
+          "score": 1.0,
+          "weight": 10.0,
+          "weighted_points": 2.0
+        },
+        {
+          "dimension_id": "programme_technical_feasibility",
+          "dimension_name": "Programme and Technical Feasibility",
+          "score": 3.0,
+          "weight": 10.0,
+          "weighted_points": 6.0
+        },
+        {
+          "dimension_id": "cost_reasonableness",
+          "dimension_name": "Cost Reasonableness",
+          "score": 1.0,
+          "weight": 15.0,
+          "weighted_points": 3.0
+        },
+        {
+          "dimension_id": "value_for_money",
+          "dimension_name": "Value for Money and Resource Efficiency",
+          "score": 1.0,
+          "weight": 15.0,
+          "weighted_points": 3.0
+        },
+        {
+          "dimension_id": "expected_outputs_outcomes",
+          "dimension_name": "Expected Outputs and Outcomes",
+          "score": 1.0,
+          "weight": 10.0,
+          "weighted_points": 2.0
+        },
+        {
+          "dimension_id": "financial_sustainability",
+          "dimension_name": "Financial Sustainability",
+          "score": 1.0,
+          "weight": 10.0,
+          "weighted_points": 2.0
+        },
+        {
+          "dimension_id": "legal_compliance_risk",
+          "dimension_name": "Legal, Compliance and Risk Readiness",
+          "score": 1.0,
+          "weight": 10.0,
+          "weighted_points": 2.0
+        },
+        {
+          "dimension_id": "documentation_completeness",
+          "dimension_name": "Documentation Completeness",
+          "score": 1.0,
+          "weight": 5.0,
+          "weighted_points": 1.0
+        }
+      ]
+    },
+    "red_flags": [
+      {
+        "finding_id": "SYNTH-BR-2026-003-RF-04",
+        "budget_request_id": "SYNTH-BR-2026-003",
+        "rule_id": "RF-04",
+        "description": "Missing price evidence",
+        "severity": "MEDIUM",
+        "evidence": "Line item LI-006 ('Miscellaneous cloud services and AI tokens') lacks price evidence.",
+        "financial_implications": "Unverified 36,000,000 IDR.",
+        "risk_implications": "Cost overestimation risk.",
+        "required_action": "Attach verifiable price evidence before Gate 4 clearance.",
+        "responsible_function": "Requesting Division",
+        "resolution_status": "OPEN"
+      },
+      {
+        "finding_id": "SYNTH-BR-2026-003-RF-05",
+        "budget_request_id": "SYNTH-BR-2026-003",
+        "rule_id": "RF-05",
+        "description": "Vague expenditure descriptions",
+        "severity": "MEDIUM",
+        "evidence": "Vague description in LI-006: 'Miscellaneous cloud services and AI tokens'.",
+        "financial_implications": "Unclear expenditure scope.",
+        "risk_implications": "Auditability gap.",
+        "required_action": "Specify exact goods/services, technical specifications, and purpose.",
+        "responsible_function": "Requesting Division",
+        "resolution_status": "OPEN"
+      },
+      {
+        "finding_id": "SYNTH-BR-2026-003-RF-06",
+        "budget_request_id": "SYNTH-BR-2026-003",
+        "rule_id": "RF-06",
+        "description": "Unclear quantities",
+        "severity": "MEDIUM",
+        "evidence": "Unclear/zero quantity in LI-006.",
+        "financial_implications": "Unit rate cannot be verified.",
+        "risk_implications": "Control weakness.",
+        "required_action": "Provide explicit unit counts, durations, and unit-of-measure.",
+        "responsible_function": "Requesting Division",
+        "resolution_status": "OPEN"
+      },
+      {
+        "finding_id": "SYNTH-BR-2026-003-RF-16",
+        "budget_request_id": "SYNTH-BR-2026-003",
+        "rule_id": "RF-16",
+        "description": "Unjustified recurring expenditure",
+        "severity": "HIGH",
+        "evidence": "Recurring item LI-006 without zero-cost/open-source evaluation.",
+        "financial_implications": "Ongoing 36,000,000 IDR commitment.",
+        "risk_implications": "Violates zero-cost-first principle.",
+        "required_action": "Evaluate open-source or zero-cost local alternatives before recurring commitment.",
+        "responsible_function": "D03 Finance / D05 Technology",
+        "resolution_status": "OPEN"
+      },
+      {
+        "finding_id": "SYNTH-BR-2026-003-RF-04",
+        "budget_request_id": "SYNTH-BR-2026-003",
+        "rule_id": "RF-04",
+        "description": "Missing price evidence",
+        "severity": "MEDIUM",
+        "evidence": "Line item LI-007 ('Team catering and merchandise') lacks price evidence.",
+        "financial_implications": "Unverified 12,000,000 IDR.",
+        "risk_implications": "Cost overestimation risk.",
+        "required_action": "Attach verifiable price evidence before Gate 4 clearance.",
+        "responsible_function": "Requesting Division",
+        "resolution_status": "OPEN"
+      },
+      {
+        "finding_id": "SYNTH-BR-2026-003-RF-18",
+        "budget_request_id": "SYNTH-BR-2026-003",
+        "rule_id": "RF-18",
+        "description": "Budget items inconsistent with programme scope",
+        "severity": "HIGH",
+        "evidence": "Out-of-scope item LI-007: 'Team catering and merchandise'.",
+        "financial_implications": "Misallocated 12,000,000 IDR.",
+        "risk_implications": "Scope creep / misuse of funds.",
+        "required_action": "Remove out-of-scope items or submit separate justified request.",
+        "responsible_function": "D02 Programme Management / D03 Finance",
+        "resolution_status": "OPEN"
+      },
+      {
+        "finding_id": "SYNTH-BR-2026-003-RF-08",
+        "budget_request_id": "SYNTH-BR-2026-003",
+        "rule_id": "RF-08",
+        "description": "Budget requests without measurable outputs",
+        "severity": "HIGH",
+        "evidence": "Deliverables list is empty.",
+        "financial_implications": "Expenditure unlinked to measurable outputs.",
+        "risk_implications": "Zero output accountability.",
+        "required_action": "Define concrete, measurable deliverables and acceptance criteria.",
+        "responsible_function": "D02 Programme Management",
+        "resolution_status": "OPEN"
+      },
+      {
+        "finding_id": "SYNTH-BR-2026-003-RF-10",
+        "budget_request_id": "SYNTH-BR-2026-003",
+        "rule_id": "RF-10",
+        "description": "Unverified funding sources",
+        "severity": "CRITICAL",
+        "evidence": "Funding source 'Unidentified Operational Reserve' has status NOT VERIFIED.",
+        "financial_implications": "Unfunded 48,000,000 IDR exposure.",
+        "risk_implications": "Unbacked commitment.",
+        "required_action": "Confirm funding source availability; block commitment until verified.",
+        "responsible_function": "D03 Finance & Budgeting",
+        "resolution_status": "OPEN"
+      },
+      {
+        "finding_id": "SYNTH-BR-2026-003-RF-11",
+        "budget_request_id": "SYNTH-BR-2026-003",
+        "rule_id": "RF-11",
+        "description": "Unapproved financial commitments",
+        "severity": "CRITICAL",
+        "evidence": "Expenditure marked as pre-committed before executive approval.",
+        "financial_implications": "Unauthorised financial obligation.",
+        "risk_implications": "Governance breach.",
+        "required_action": "Halt expenditure immediately; escalate for exception review.",
+        "responsible_function": "D10 Internal Audit / Institutional Leadership",
+        "resolution_status": "OPEN"
+      },
+      {
+        "finding_id": "SYNTH-BR-2026-003-RF-12",
+        "budget_request_id": "SYNTH-BR-2026-003",
+        "rule_id": "RF-12",
+        "description": "Unexplained budget increases",
+        "severity": "HIGH",
+        "evidence": "Requested 48,000,000 IDR exceeds prior baseline 24,000,000 IDR by >25%.",
+        "financial_implications": "Increase of 24,000,000 IDR.",
+        "risk_implications": "Unexplained cost escalation.",
+        "required_action": "Submit formal variance explanation and scope-change justification.",
+        "responsible_function": "D03 Finance & Budgeting",
+        "resolution_status": "OPEN"
+      },
+      {
+        "finding_id": "SYNTH-BR-2026-003-RF-14",
+        "budget_request_id": "SYNTH-BR-2026-003",
+        "rule_id": "RF-14",
+        "description": "Unclear procurement arrangements",
+        "severity": "MEDIUM",
+        "evidence": "Procurement method 'Unspecified Direct Card Charge' is unspecified.",
+        "financial_implications": "Non-competitive procurement risk.",
+        "risk_implications": "Compliance exposure.",
+        "required_action": "Specify procurement method, vendor selection criteria, and contract terms.",
+        "responsible_function": "D08 Operations & Procurement",
+        "resolution_status": "OPEN"
+      },
+      {
+        "finding_id": "SYNTH-BR-2026-003-RF-15",
+        "budget_request_id": "SYNTH-BR-2026-003",
+        "rule_id": "RF-15",
+        "description": "Missing acceptance or delivery evidence",
+        "severity": "MEDIUM",
+        "evidence": "Delivery acceptance criteria not defined.",
+        "financial_implications": "Payment without verified delivery.",
+        "risk_implications": "Value-for-money loss.",
+        "required_action": "Define delivery verification and acceptance sign-off criteria.",
+        "responsible_function": "D02 Programme Management / D08 Operations",
+        "resolution_status": "OPEN"
+      }
+    ],
+    "scenarios": {
+      "budget_request_id": "SYNTH-BR-2026-003",
+      "programme_title": "[SYNTHETIC] Proprietary Cloud AI API & SaaS Subscription Renewal",
+      "scenarios": [
+        {
+          "scenario_id": "Scenario A",
+          "name": "Full Implementation",
+          "estimated_cost_idr": 48000000.0,
+          "cost_basis": "Requested amount",
+          "scope": "Original requested scope and full deliverable set.",
+          "benefits": "Full immediate capability delivery.",
+          "risks": "Highest financial exposure; full upfront commitment.",
+          "sustainability": "Moderate; requires full funding verification."
+        },
+        {
+          "scenario_id": "Scenario B",
+          "name": "Reduced Scope",
+          "estimated_cost_idr": 25200000.0,
+          "cost_basis": "Estimated (70% of verified in-scope items)",
+          "scope": "Minimum necessary core deliverables only; non-essential items deferred.",
+          "benefits": "Preserves essential outcomes at ~30% lower cost.",
+          "risks": "Reduced auxiliary features; requires scope-cut agreement.",
+          "sustainability": "High; lower capital draw."
+        },
+        {
+          "scenario_id": "Scenario C",
+          "name": "Phased Implementation",
+          "estimated_cost_idr": 18000000.0,
+          "cost_basis": "Estimated Phase 1 tranche (50% of in-scope items)",
+          "scope": "Stage 1 milestone-gated release; Stage 2 conditional on Phase 1 verification.",
+          "benefits": "Limits upfront exposure and enforces milestone accountability.",
+          "risks": "Longer overall delivery timeline.",
+          "sustainability": "High; milestone-gated cash flow."
+        },
+        {
+          "scenario_id": "Scenario D",
+          "name": "Zero-Additional-Cost / Internal-Resource Alternative",
+          "estimated_cost_idr": 0.0,
+          "cost_basis": "Zero-additional-cost baseline",
+          "scope": "Reuse existing Dell Precision 7540 / GEEKOM A8 hardware, open-source stack (Ollama, Qdrant, Neo4j), or defer non-essential spend.",
+          "benefits": "Zero cash outflow; strict adherence to zero-cost-first policy.",
+          "risks": "Viable only if internal capacity suffices (Viable for this request).",
+          "sustainability": "Maximum financial sustainability."
+        }
+      ]
+    },
+    "authority": {
+      "budget_request_id": "SYNTH-BR-2026-003",
+      "threshold_category": "THRESHOLD-04",
+      "expenditure_category": "Unbudgeted expenditure",
+      "monetary_ceiling": "TO BE DETERMINED BY JPAIS LEADERSHIP",
+      "proposed_authority_level": "Level_1",
+      "required_review_functions": [
+        "D03 Finance, Budgeting & Resource Management",
+        "D10 Monitoring, Evaluation, Risk & Internal Audit"
+      ],
+      "approving_authority": "Institutional Leadership (Level 1) — Reserved Matter",
+      "authority_threshold_status": "TO BE DETERMINED BY JPAIS LEADERSHIP",
+      "gate_7_authority_verification": "REQUIRES HUMAN AUTHORITY CONFIRMATION",
+      "gate_8_executive_decision": "PENDING HUMAN DECISION"
+    },
+    "recommendation": "RETURN FOR REVISION",
+    "recommended_amount_idr": 0.0,
+    "conditions": [
+      "Submit all missing standard governance documents."
+    ]
+  },
+  {
+    "request": {
+      "budget_request_id": "SYNTH-BR-2026-004",
+      "is_synthetic": true,
+      "programme_id": "SYNTH-PROG-TRN-04",
+      "activity_id": "SYNTH-ACT-004",
+      "programme_title": "[SYNTHETIC] Judicial Data Governance & Privacy Compliance Workshop",
+      "requesting_division": "D06",
+      "expenditure_category": "Training and capacity-building expenditure",
+      "strategic_objective": "Train judicial researchers on P1-P5 data classification and anonymisation SOPs.",
+      "submission_date": "2026-12-06",
+      "requested_amount_idr": 9500000,
+      "proposed_funding_source": "Training Allocation (Provisional)",
+      "funding_source_status": "VERIFIED",
+      "implementation_start": "2027-01-20",
+      "implementation_end": "2027-02-15",
+      "requested_decision_date": "2027-01-05",
+      "threshold_category": "THRESHOLD-01",
+      "mandatory_commitment": true,
+      "urgency": "High",
+      "beneficiaries_count": 40,
+      "pre_committed": false,
+      "conflict_of_interest_declared": false,
+      "prior_approved_budget_idr": 9500000,
+      "recurring_annual_cost_idr": 0,
+      "open_source_alternative_evaluated": true,
+      "zero_cost_option_viable": false,
+      "procurement_method": "Internal Venue + Certified Trainer Honorarium",
+      "acceptance_criteria_defined": true,
+      "submitted_documents": [
+        "Budget Proposal Form",
+        "Itemised Cost Breakdown",
+        "Strategic Alignment Statement",
+        "Deliverables and Timeline Schedule",
+        "Verified Price Evidence / Vendor Quotes",
+        "Risk & Compliance Self-Assessment",
+        "Zero-Cost / Open-Source Alternatives Analysis"
+      ],
+      "line_items": [
+        {
+          "item_id": "LI-008",
+          "description": "External Data Protection Specialist Honorarium (2 Sessions)",
+          "quantity": 2,
+          "unit": "session",
+          "unit_cost_idr": 3500000,
+          "total_cost_idr": 7000000,
+          "has_price_evidence": true,
+          "in_scope": true,
+          "is_recurring": false
+        },
+        {
+          "item_id": "LI-009",
+          "description": "Printed Training Handbooks & Compliance Checklists",
+          "quantity": 50,
+          "unit": "copy",
+          "unit_cost_idr": 50000,
+          "total_cost_idr": 2500000,
+          "has_price_evidence": true,
+          "in_scope": true,
+          "is_recurring": false
+        }
+      ],
+      "deliverables": [
+        {
+          "deliverable_id": "DEL-004",
+          "description": "40 researchers certified in JPAIS P1-P5 classification and anonymisation",
+          "measurable_kpi": ">= 90% post-training assessment pass rate",
+          "due_date": "2027-02-10"
+        }
+      ],
+      "dimension_scores": {
+        "strategic_alignment": 5,
+        "necessity_justification": 5,
+        "programme_technical_feasibility": 5,
+        "cost_reasonableness": 4,
+        "value_for_money": 5,
+        "expected_outputs_outcomes": 5,
+        "financial_sustainability": 5,
+        "legal_compliance_risk": 5,
+        "documentation_completeness": 5
+      },
+      "division_name": "Data Governance & Knowledge Management",
+      "registration_status": "UNDER REVIEW",
+      "human_approval_status": "PENDING HUMAN DECISION",
+      "governance_note": "PROVISIONAL: Registered by JPAIS-GAA04; not approved."
+    },
+    "completeness": {
+      "budget_request_id": "SYNTH-BR-2026-004",
+      "completeness_status": "COMPLETE",
+      "gate_1_administrative_readiness": "PASS",
+      "missing_standard_documents": [],
+      "observations": [],
+      "submitted_count": 7
+    },
+    "strategic": {
+      "budget_request_id": "SYNTH-BR-2026-004",
+      "strategic_objective": "Train judicial researchers on P1-P5 data classification and anonymisation SOPs.",
+      "strategic_alignment_score": 5,
+      "necessity_score": 5,
+      "strategic_value_rating": "High",
+      "urgency": "High",
+      "beneficiaries_count": 40,
+      "mandatory_commitment": true,
+      "gate_2_strategic_necessity": "PASS"
+    },
+    "financial": {
+      "budget_request_id": "SYNTH-BR-2026-004",
+      "requested_amount_idr": 9500000.0,
+      "assessed_amount_idr": 9500000.0,
+      "verified_cost_evidence_idr": 9500000.0,
+      "unverified_cost_idr": 0.0,
+      "out_of_scope_cost_idr": 0.0,
+      "evidence_coverage_pct": 100.0,
+      "funding_source_status": "VERIFIED",
+      "recurring_annual_cost_idr": 0.0,
+      "arithmetic_errors": [],
+      "gate_4_financial_integrity": "PASS"
+    },
+    "score": {
+      "budget_request_id": "SYNTH-BR-2026-004",
+      "weighted_score": 97.0,
+      "interpretation_band": "Strong proposal",
+      "score_advisory_action": "RECOMMEND APPROVAL",
+      "threshold_status": "PROPOSED",
+      "advisory_disclaimer": "Scoring is advisory only; mandatory gates and human authority override.",
+      "dimension_breakdown": [
+        {
+          "dimension_id": "strategic_alignment",
+          "dimension_name": "Strategic Alignment",
+          "score": 5.0,
+          "weight": 15.0,
+          "weighted_points": 15.0
+        },
+        {
+          "dimension_id": "necessity_justification",
+          "dimension_name": "Necessity and Problem Justification",
+          "score": 5.0,
+          "weight": 10.0,
+          "weighted_points": 10.0
+        },
+        {
+          "dimension_id": "programme_technical_feasibility",
+          "dimension_name": "Programme and Technical Feasibility",
+          "score": 5.0,
+          "weight": 10.0,
+          "weighted_points": 10.0
+        },
+        {
+          "dimension_id": "cost_reasonableness",
+          "dimension_name": "Cost Reasonableness",
+          "score": 4.0,
+          "weight": 15.0,
+          "weighted_points": 12.0
+        },
+        {
+          "dimension_id": "value_for_money",
+          "dimension_name": "Value for Money and Resource Efficiency",
+          "score": 5.0,
+          "weight": 15.0,
+          "weighted_points": 15.0
+        },
+        {
+          "dimension_id": "expected_outputs_outcomes",
+          "dimension_name": "Expected Outputs and Outcomes",
+          "score": 5.0,
+          "weight": 10.0,
+          "weighted_points": 10.0
+        },
+        {
+          "dimension_id": "financial_sustainability",
+          "dimension_name": "Financial Sustainability",
+          "score": 5.0,
+          "weight": 10.0,
+          "weighted_points": 10.0
+        },
+        {
+          "dimension_id": "legal_compliance_risk",
+          "dimension_name": "Legal, Compliance and Risk Readiness",
+          "score": 5.0,
+          "weight": 10.0,
+          "weighted_points": 10.0
+        },
+        {
+          "dimension_id": "documentation_completeness",
+          "dimension_name": "Documentation Completeness",
+          "score": 5.0,
+          "weight": 5.0,
+          "weighted_points": 5.0
+        }
+      ]
+    },
+    "red_flags": [],
+    "scenarios": {
+      "budget_request_id": "SYNTH-BR-2026-004",
+      "programme_title": "[SYNTHETIC] Judicial Data Governance & Privacy Compliance Workshop",
+      "scenarios": [
+        {
+          "scenario_id": "Scenario A",
+          "name": "Full Implementation",
+          "estimated_cost_idr": 9500000.0,
+          "cost_basis": "Requested amount",
+          "scope": "Original requested scope and full deliverable set.",
+          "benefits": "Full immediate capability delivery.",
+          "risks": "Highest financial exposure; full upfront commitment.",
+          "sustainability": "Moderate; requires full funding verification."
+        },
+        {
+          "scenario_id": "Scenario B",
+          "name": "Reduced Scope",
+          "estimated_cost_idr": 6650000.0,
+          "cost_basis": "Estimated (70% of verified in-scope items)",
+          "scope": "Minimum necessary core deliverables only; non-essential items deferred.",
+          "benefits": "Preserves essential outcomes at ~30% lower cost.",
+          "risks": "Reduced auxiliary features; requires scope-cut agreement.",
+          "sustainability": "High; lower capital draw."
+        },
+        {
+          "scenario_id": "Scenario C",
+          "name": "Phased Implementation",
+          "estimated_cost_idr": 4750000.0,
+          "cost_basis": "Estimated Phase 1 tranche (50% of in-scope items)",
+          "scope": "Stage 1 milestone-gated release; Stage 2 conditional on Phase 1 verification.",
+          "benefits": "Limits upfront exposure and enforces milestone accountability.",
+          "risks": "Longer overall delivery timeline.",
+          "sustainability": "High; milestone-gated cash flow."
+        },
+        {
+          "scenario_id": "Scenario D",
+          "name": "Zero-Additional-Cost / Internal-Resource Alternative",
+          "estimated_cost_idr": 0.0,
+          "cost_basis": "Zero-additional-cost baseline",
+          "scope": "Reuse existing Dell Precision 7540 / GEEKOM A8 hardware, open-source stack (Ollama, Qdrant, Neo4j), or defer non-essential spend.",
+          "benefits": "Zero cash outflow; strict adherence to zero-cost-first policy.",
+          "risks": "Viable only if internal capacity suffices (Partial/limited viability for hardware/external spend).",
+          "sustainability": "Maximum financial sustainability."
+        }
+      ]
+    },
+    "authority": {
+      "budget_request_id": "SYNTH-BR-2026-004",
+      "threshold_category": "THRESHOLD-01",
+      "expenditure_category": "Routine operational expenditure",
+      "monetary_ceiling": "TO BE DETERMINED BY JPAIS LEADERSHIP",
+      "proposed_authority_level": "Level_2",
+      "required_review_functions": [
+        "D03 Finance, Budgeting & Resource Management",
+        "D08 Operations, Procurement & Administration"
+      ],
+      "approving_authority": "TO BE DETERMINED BY JPAIS LEADERSHIP (Proposed: Level 1 or Delegated Level 2)",
+      "authority_threshold_status": "TO BE DETERMINED BY JPAIS LEADERSHIP",
+      "gate_7_authority_verification": "REQUIRES HUMAN AUTHORITY CONFIRMATION",
+      "gate_8_executive_decision": "PENDING HUMAN DECISION"
+    },
+    "recommendation": "RECOMMEND APPROVAL",
+    "recommended_amount_idr": 9500000.0,
+    "conditions": [
+      "Maintain milestone-based delivery verification before final payment."
+    ]
+  },
+  {
+    "request": {
+      "budget_request_id": "SYNTH-BR-2026-005",
+      "is_synthetic": true,
+      "programme_id": "SYNTH-PROG-SEC-05",
+      "activity_id": "SYNTH-ACT-005",
+      "programme_title": "[SYNTHETIC] Independent Cybersecurity & Audit Trail Penetration Test",
+      "requesting_division": "D10",
+      "expenditure_category": "Operational expenditure",
+      "strategic_objective": "Verify localhost binding, access controls, and SQLite audit log integrity.",
+      "submission_date": "2026-12-08",
+      "requested_amount_idr": 15000000,
+      "proposed_funding_source": "Oversight & Security Reserve (Provisional)",
+      "funding_source_status": "VERIFIED",
+      "implementation_start": "2027-02-01",
+      "implementation_end": "2027-02-28",
+      "requested_decision_date": "2027-01-15",
+      "threshold_category": "THRESHOLD-02",
+      "mandatory_commitment": true,
+      "urgency": "High",
+      "beneficiaries_count": 30,
+      "pre_committed": false,
+      "conflict_of_interest_declared": false,
+      "prior_approved_budget_idr": 15000000,
+      "recurring_annual_cost_idr": 0,
+      "open_source_alternative_evaluated": true,
+      "zero_cost_option_viable": false,
+      "procurement_method": "Competitive 3-Quote Independent Security Assessor",
+      "acceptance_criteria_defined": true,
+      "submitted_documents": [
+        "Budget Proposal Form",
+        "Itemised Cost Breakdown",
+        "Strategic Alignment Statement",
+        "Deliverables and Timeline Schedule",
+        "Verified Price Evidence / Vendor Quotes",
+        "Risk & Compliance Self-Assessment",
+        "Zero-Cost / Open-Source Alternatives Analysis"
+      ],
+      "line_items": [
+        {
+          "item_id": "LI-010",
+          "description": "Independent Security & Access Control Audit (5 Mandays)",
+          "quantity": 5,
+          "unit": "manday",
+          "unit_cost_idr": 3000000,
+          "total_cost_idr": 15000000,
+          "has_price_evidence": true,
+          "in_scope": true,
+          "is_recurring": false
+        }
+      ],
+      "deliverables": [
+        {
+          "deliverable_id": "DEL-005",
+          "description": "Independent Security & Audit Trail Verification Report",
+          "measurable_kpi": "0 critical unmitigated vulnerabilities; signed audit report",
+          "due_date": "2027-02-28"
+        }
+      ],
+      "dimension_scores": {
+        "strategic_alignment": 5,
+        "necessity_justification": 5,
+        "programme_technical_feasibility": 4,
+        "cost_reasonableness": 4,
+        "value_for_money": 4,
+        "expected_outputs_outcomes": 5,
+        "financial_sustainability": 4,
+        "legal_compliance_risk": 5,
+        "documentation_completeness": 5
+      },
+      "division_name": "Monitoring, Evaluation, Risk & Internal Audit",
+      "registration_status": "UNDER REVIEW",
+      "human_approval_status": "PENDING HUMAN DECISION",
+      "governance_note": "PROVISIONAL: Registered by JPAIS-GAA04; not approved."
+    },
+    "completeness": {
+      "budget_request_id": "SYNTH-BR-2026-005",
+      "completeness_status": "COMPLETE",
+      "gate_1_administrative_readiness": "PASS",
+      "missing_standard_documents": [],
+      "observations": [],
+      "submitted_count": 7
+    },
+    "strategic": {
+      "budget_request_id": "SYNTH-BR-2026-005",
+      "strategic_objective": "Verify localhost binding, access controls, and SQLite audit log integrity.",
+      "strategic_alignment_score": 5,
+      "necessity_score": 5,
+      "strategic_value_rating": "High",
+      "urgency": "High",
+      "beneficiaries_count": 30,
+      "mandatory_commitment": true,
+      "gate_2_strategic_necessity": "PASS"
+    },
+    "financial": {
+      "budget_request_id": "SYNTH-BR-2026-005",
+      "requested_amount_idr": 15000000.0,
+      "assessed_amount_idr": 15000000.0,
+      "verified_cost_evidence_idr": 15000000.0,
+      "unverified_cost_idr": 0.0,
+      "out_of_scope_cost_idr": 0.0,
+      "evidence_coverage_pct": 100.0,
+      "funding_source_status": "VERIFIED",
+      "recurring_annual_cost_idr": 0.0,
+      "arithmetic_errors": [],
+      "gate_4_financial_integrity": "PASS"
+    },
+    "score": {
+      "budget_request_id": "SYNTH-BR-2026-005",
+      "weighted_score": 90.0,
+      "interpretation_band": "Strong proposal",
+      "score_advisory_action": "RECOMMEND APPROVAL",
+      "threshold_status": "PROPOSED",
+      "advisory_disclaimer": "Scoring is advisory only; mandatory gates and human authority override.",
+      "dimension_breakdown": [
+        {
+          "dimension_id": "strategic_alignment",
+          "dimension_name": "Strategic Alignment",
+          "score": 5.0,
+          "weight": 15.0,
+          "weighted_points": 15.0
+        },
+        {
+          "dimension_id": "necessity_justification",
+          "dimension_name": "Necessity and Problem Justification",
+          "score": 5.0,
+          "weight": 10.0,
+          "weighted_points": 10.0
+        },
+        {
+          "dimension_id": "programme_technical_feasibility",
+          "dimension_name": "Programme and Technical Feasibility",
+          "score": 4.0,
+          "weight": 10.0,
+          "weighted_points": 8.0
+        },
+        {
+          "dimension_id": "cost_reasonableness",
+          "dimension_name": "Cost Reasonableness",
+          "score": 4.0,
+          "weight": 15.0,
+          "weighted_points": 12.0
+        },
+        {
+          "dimension_id": "value_for_money",
+          "dimension_name": "Value for Money and Resource Efficiency",
+          "score": 4.0,
+          "weight": 15.0,
+          "weighted_points": 12.0
+        },
+        {
+          "dimension_id": "expected_outputs_outcomes",
+          "dimension_name": "Expected Outputs and Outcomes",
+          "score": 5.0,
+          "weight": 10.0,
+          "weighted_points": 10.0
+        },
+        {
+          "dimension_id": "financial_sustainability",
+          "dimension_name": "Financial Sustainability",
+          "score": 4.0,
+          "weight": 10.0,
+          "weighted_points": 8.0
+        },
+        {
+          "dimension_id": "legal_compliance_risk",
+          "dimension_name": "Legal, Compliance and Risk Readiness",
+          "score": 5.0,
+          "weight": 10.0,
+          "weighted_points": 10.0
+        },
+        {
+          "dimension_id": "documentation_completeness",
+          "dimension_name": "Documentation Completeness",
+          "score": 5.0,
+          "weight": 5.0,
+          "weighted_points": 5.0
+        }
+      ]
+    },
+    "red_flags": [],
+    "scenarios": {
+      "budget_request_id": "SYNTH-BR-2026-005",
+      "programme_title": "[SYNTHETIC] Independent Cybersecurity & Audit Trail Penetration Test",
+      "scenarios": [
+        {
+          "scenario_id": "Scenario A",
+          "name": "Full Implementation",
+          "estimated_cost_idr": 15000000.0,
+          "cost_basis": "Requested amount",
+          "scope": "Original requested scope and full deliverable set.",
+          "benefits": "Full immediate capability delivery.",
+          "risks": "Highest financial exposure; full upfront commitment.",
+          "sustainability": "Moderate; requires full funding verification."
+        },
+        {
+          "scenario_id": "Scenario B",
+          "name": "Reduced Scope",
+          "estimated_cost_idr": 10500000.0,
+          "cost_basis": "Estimated (70% of verified in-scope items)",
+          "scope": "Minimum necessary core deliverables only; non-essential items deferred.",
+          "benefits": "Preserves essential outcomes at ~30% lower cost.",
+          "risks": "Reduced auxiliary features; requires scope-cut agreement.",
+          "sustainability": "High; lower capital draw."
+        },
+        {
+          "scenario_id": "Scenario C",
+          "name": "Phased Implementation",
+          "estimated_cost_idr": 7500000.0,
+          "cost_basis": "Estimated Phase 1 tranche (50% of in-scope items)",
+          "scope": "Stage 1 milestone-gated release; Stage 2 conditional on Phase 1 verification.",
+          "benefits": "Limits upfront exposure and enforces milestone accountability.",
+          "risks": "Longer overall delivery timeline.",
+          "sustainability": "High; milestone-gated cash flow."
+        },
+        {
+          "scenario_id": "Scenario D",
+          "name": "Zero-Additional-Cost / Internal-Resource Alternative",
+          "estimated_cost_idr": 0.0,
+          "cost_basis": "Zero-additional-cost baseline",
+          "scope": "Reuse existing Dell Precision 7540 / GEEKOM A8 hardware, open-source stack (Ollama, Qdrant, Neo4j), or defer non-essential spend.",
+          "benefits": "Zero cash outflow; strict adherence to zero-cost-first policy.",
+          "risks": "Viable only if internal capacity suffices (Partial/limited viability for hardware/external spend).",
+          "sustainability": "Maximum financial sustainability."
+        }
+      ]
+    },
+    "authority": {
+      "budget_request_id": "SYNTH-BR-2026-005",
+      "threshold_category": "THRESHOLD-02",
+      "expenditure_category": "Programme-level expenditure",
+      "monetary_ceiling": "TO BE DETERMINED BY JPAIS LEADERSHIP",
+      "proposed_authority_level": "Level_1",
+      "required_review_functions": [
+        "D01 Strategic Planning",
+        "D03 Finance, Budgeting & Resource Management",
+        "D04 Legal, Ethics & Regulatory Compliance"
+      ],
+      "approving_authority": "TO BE DETERMINED BY JPAIS LEADERSHIP (Proposed: Level 1)",
+      "authority_threshold_status": "TO BE DETERMINED BY JPAIS LEADERSHIP",
+      "gate_7_authority_verification": "REQUIRES HUMAN AUTHORITY CONFIRMATION",
+      "gate_8_executive_decision": "PENDING HUMAN DECISION"
+    },
+    "recommendation": "RECOMMEND APPROVAL",
+    "recommended_amount_idr": 15000000.0,
+    "conditions": [
+      "Maintain milestone-based delivery verification before final payment."
+    ]
+  }
+]

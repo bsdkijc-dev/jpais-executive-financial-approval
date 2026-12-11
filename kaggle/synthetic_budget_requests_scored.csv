@@ -1,0 +1,6 @@
+budget_request_id,programme,requested_budget_idr,strategic_value,urgency,feasibility,risk,weighted_score,priority_category,tier_rank,recommendation,funding_note
+SYNTH-BR-2026-004,[SYNTHETIC] Judicial Data Governance & Privacy Compliance Workshop,9500000,High,High,High,LOW,97.0,Mandatory Institutional Commitment,1,RECOMMEND APPROVAL,Priority ranking is advisory; higher rank does not auto-fund.
+SYNTH-BR-2026-005,[SYNTHETIC] Independent Cybersecurity & Audit Trail Penetration Test,15000000,High,High,High,LOW,90.0,Mandatory Institutional Commitment,1,RECOMMEND APPROVAL,Priority ranking is advisory; higher rank does not auto-fund.
+SYNTH-BR-2026-001,[SYNTHETIC] Local LLM & Vector Index Expansion on Dell Precision 7540,18500000,High,High,High,LOW,93.0,Critical Enabling Investment,2,RECOMMEND APPROVAL,Priority ranking is advisory; higher rank does not auto-fund.
+SYNTH-BR-2026-002,[SYNTHETIC] Judicial Contempt-of-Court & Transparency Policy Monograph,12000000,High,Medium,High,MEDIUM,79.0,High-Value Discretionary Programme,3,RECOMMEND APPROVAL WITH CONDITIONS,Priority ranking is advisory; higher rank does not auto-fund.
+SYNTH-BR-2026-003,[SYNTHETIC] Proprietary Cloud AI API & SaaS Subscription Renewal,48000000,Low,Low,Medium,CRITICAL,27.0,Low-Priority / Unready Proposal,5,RETURN FOR REVISION,Priority ranking is advisory; higher rank does not auto-fund.

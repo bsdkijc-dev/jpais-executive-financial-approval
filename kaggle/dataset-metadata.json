@@ -1,0 +1,18 @@
+{
+  "title": "JPAIS-GAA04 Executive Financial Approval Synthetic Benchmark Dataset v1.0",
+  "id": "judicialcollege/jpais-gaa04-financial-approval-synthetic-v1",
+  "licenses": [
+    {
+      "name": "CC-BY-NC-SA-4.0"
+    }
+  ],
+  "isPrivate": true,
+  "keywords": [
+    "judicial-ai",
+    "financial-governance",
+    "decision-intelligence",
+    "synthetic-data",
+    "jpais"
+  ],
+  "description": "Provisional synthetic benchmark dataset (SYNTH-BR-2026-001 to 005) for JPAIS-GAA04 Executive Financial Approval Intelligence Engine v1.0. Human sign-off fields remain PENDING_HUMAN_DECISION."
+}

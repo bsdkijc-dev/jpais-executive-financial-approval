@@ -1,0 +1,11 @@
+{
+  "budget_request_id": "SYNTH-BR-2026-004",
+  "strategic_objective": "Train judicial researchers on P1-P5 data classification and anonymisation SOPs.",
+  "strategic_alignment_score": 5,
+  "necessity_score": 5,
+  "strategic_value_rating": "High",
+  "urgency": "High",
+  "beneficiaries_count": 40,
+  "mandatory_commitment": true,
+  "gate_2_strategic_necessity": "PASS"
+}

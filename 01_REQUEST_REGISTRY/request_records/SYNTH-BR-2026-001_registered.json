@@ -1,0 +1,96 @@
+{
+  "budget_request_id": "SYNTH-BR-2026-001",
+  "is_synthetic": true,
+  "programme_id": "SYNTH-PROG-AI-01",
+  "activity_id": "SYNTH-ACT-001",
+  "programme_title": "[SYNTHETIC] Local LLM & Vector Index Expansion on Dell Precision 7540",
+  "requesting_division": "D05",
+  "expenditure_category": "Technology and AI development expenditure",
+  "strategic_objective": "Strengthen sovereign local-first judicial AI inference without external cloud APIs.",
+  "submission_date": "2026-12-01",
+  "requested_amount_idr": 18500000,
+  "proposed_funding_source": "Internal Capital Allocation (Provisional)",
+  "funding_source_status": "VERIFIED",
+  "implementation_start": "2026-12-15",
+  "implementation_end": "2027-02-28",
+  "requested_decision_date": "2026-12-14",
+  "threshold_category": "THRESHOLD-02",
+  "mandatory_commitment": false,
+  "urgency": "High",
+  "beneficiaries_count": 25,
+  "pre_committed": false,
+  "conflict_of_interest_declared": false,
+  "prior_approved_budget_idr": 18500000,
+  "recurring_annual_cost_idr": 0,
+  "open_source_alternative_evaluated": true,
+  "zero_cost_option_viable": false,
+  "procurement_method": "Direct Local Hardware Upgrade (3 Vendor Quotes Attached)",
+  "acceptance_criteria_defined": true,
+  "submitted_documents": [
+    "Budget Proposal Form",
+    "Itemised Cost Breakdown",
+    "Strategic Alignment Statement",
+    "Deliverables and Timeline Schedule",
+    "Verified Price Evidence / Vendor Quotes",
+    "Risk & Compliance Self-Assessment",
+    "Zero-Cost / Open-Source Alternatives Analysis"
+  ],
+  "line_items": [
+    {
+      "item_id": "LI-001",
+      "description": "2TB NVMe Enterprise SSD Upgrade for Local Qdrant & Neo4j Storage",
+      "quantity": 2,
+      "unit": "unit",
+      "unit_cost_idr": 4500000,
+      "total_cost_idr": 9000000,
+      "has_price_evidence": true,
+      "in_scope": true,
+      "is_recurring": false
+    },
+    {
+      "item_id": "LI-002",
+      "description": "UPS Battery Backup 1500VA for Workstation & Local Server",
+      "quantity": 1,
+      "unit": "unit",
+      "unit_cost_idr": 6500000,
+      "total_cost_idr": 6500000,
+      "has_price_evidence": true,
+      "in_scope": true,
+      "is_recurring": false
+    },
+    {
+      "item_id": "LI-003",
+      "description": "External Encrypted Cold-Backup HDD 8TB",
+      "quantity": 1,
+      "unit": "unit",
+      "unit_cost_idr": 3000000,
+      "total_cost_idr": 3000000,
+      "has_price_evidence": true,
+      "in_scope": true,
+      "is_recurring": false
+    }
+  ],
+  "deliverables": [
+    {
+      "deliverable_id": "DEL-001",
+      "description": "Expanded local Qdrant/Neo4j storage capacity with automated encrypted backup",
+      "measurable_kpi": "Storage capacity >= 4TB NVMe + 100% weekly backup verification",
+      "due_date": "2027-01-31"
+    }
+  ],
+  "dimension_scores": {
+    "strategic_alignment": 5,
+    "necessity_justification": 4,
+    "programme_technical_feasibility": 5,
+    "cost_reasonableness": 5,
+    "value_for_money": 4,
+    "expected_outputs_outcomes": 4,
+    "financial_sustainability": 5,
+    "legal_compliance_risk": 5,
+    "documentation_completeness": 5
+  },
+  "division_name": "Technology, AI & Infrastructure Engineering",
+  "registration_status": "UNDER REVIEW",
+  "human_approval_status": "PENDING HUMAN DECISION",
+  "governance_note": "PROVISIONAL: Registered by JPAIS-GAA04; not approved."
+}

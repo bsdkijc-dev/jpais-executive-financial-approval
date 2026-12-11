@@ -1,0 +1,11 @@
+{
+  "budget_request_id": "SYNTH-BR-2026-005",
+  "strategic_objective": "Verify localhost binding, access controls, and SQLite audit log integrity.",
+  "strategic_alignment_score": 5,
+  "necessity_score": 5,
+  "strategic_value_rating": "High",
+  "urgency": "High",
+  "beneficiaries_count": 30,
+  "mandatory_commitment": true,
+  "gate_2_strategic_necessity": "PASS"
+}

@@ -1,0 +1,91 @@
+# JPAIS Delegation of Authority Thresholds (Financial) v1.0
+# Status: TO BE DETERMINED AND APPROVED BY JPAIS LEADERSHIP
+# Note: Monetary thresholds are intentionally NOT fabricated. Placeholders align with JPAIS-GAA02.
+
+authority_levels:
+  Level_1: "Institutional Leadership (Executive / Founder)"
+  Level_2: "Functional Leadership (Division Lead)"
+  Level_3: "Programme and Project Management"
+  Level_4: "Operational Execution"
+  Level_5: "Independent Oversight (Audit & Risk)"
+
+thresholds:
+  THRESHOLD-01:
+    category: "Routine operational expenditure"
+    monetary_ceiling: "TO BE DETERMINED BY JPAIS LEADERSHIP"
+    proposed_authority_level: "Level_2"
+    required_review:
+      - "D03 Finance, Budgeting & Resource Management"
+      - "D08 Operations, Procurement & Administration"
+    approving_authority: "TO BE DETERMINED BY JPAIS LEADERSHIP (Proposed: Level 1 or Delegated Level 2)"
+    supporting_documentation:
+      - "Budget Proposal Form"
+      - "Itemised Cost Breakdown"
+      - "Price Quote / Evidence"
+    escalation_requirements: "Escalate to Level 1 if unbudgeted, recurring, or conflict of interest exists."
+    status: "TO BE DETERMINED BY JPAIS LEADERSHIP"
+
+  THRESHOLD-02:
+    category: "Programme-level expenditure"
+    monetary_ceiling: "TO BE DETERMINED BY JPAIS LEADERSHIP"
+    proposed_authority_level: "Level_1"
+    required_review:
+      - "D01 Strategic Planning"
+      - "D03 Finance, Budgeting & Resource Management"
+      - "D04 Legal, Ethics & Regulatory Compliance"
+    approving_authority: "TO BE DETERMINED BY JPAIS LEADERSHIP (Proposed: Level 1)"
+    supporting_documentation:
+      - "Approved Programme Plan"
+      - "Itemised Cost Breakdown"
+      - "Value-for-Money & Zero-Cost Alternatives Analysis"
+      - "Risk & Compliance Assessment"
+    escalation_requirements: "Mandatory Level 1 executive review; D10 oversight notification."
+    status: "TO BE DETERMINED BY JPAIS LEADERSHIP"
+
+  THRESHOLD-03:
+    category: "Major programme expenditure"
+    monetary_ceiling: "TO BE DETERMINED BY JPAIS LEADERSHIP"
+    proposed_authority_level: "Level_1"
+    required_review:
+      - "D01 Strategic Planning"
+      - "D03 Finance, Budgeting & Resource Management"
+      - "D04 Legal, Ethics & Regulatory Compliance"
+      - "D05 Technology, AI & Infrastructure Engineering (if technical)"
+      - "D10 Monitoring, Evaluation, Risk & Internal Audit"
+    approving_authority: "Institutional Leadership (Level 1) — Reserved Matter"
+    supporting_documentation:
+      - "Full Executive Decision Package"
+      - "Independent Cost Verification"
+      - "Multi-Scenario Analysis"
+      - "Legal & Data Protection Clearance"
+    escalation_requirements: "Cannot be delegated without explicit written instrument."
+    status: "TO BE DETERMINED BY JPAIS LEADERSHIP"
+
+  THRESHOLD-04:
+    category: "Unbudgeted expenditure"
+    monetary_ceiling: "TO BE DETERMINED BY JPAIS LEADERSHIP"
+    proposed_authority_level: "Level_1"
+    required_review:
+      - "D03 Finance, Budgeting & Resource Management"
+      - "D10 Monitoring, Evaluation, Risk & Internal Audit"
+    approving_authority: "Institutional Leadership (Level 1) — Reserved Matter"
+    supporting_documentation:
+      - "Budget Amendment Justification"
+      - "Funding Source Verification"
+      - "Impact on Existing Commitments"
+    escalation_requirements: "Immediate escalation to Institutional Leadership regardless of amount."
+    status: "TO BE DETERMINED BY JPAIS LEADERSHIP"
+
+  THRESHOLD-05:
+    category: "Institutional strategic commitment"
+    monetary_ceiling: "TO BE DETERMINED BY JPAIS LEADERSHIP"
+    proposed_authority_level: "Level_1"
+    required_review:
+      - "All Relevant Divisions (D01-D10)"
+    approving_authority: "Institutional Leadership (Level 1) — Non-Delegable Reserved Matter"
+    supporting_documentation:
+      - "Strategic Business Case"
+      - "Multi-Year Sustainability & Obligation Analysis"
+      - "Legal, IP & Regulatory Clearance"
+    escalation_requirements: "Non-delegable; requires formal executive decision record."
+    status: "TO BE DETERMINED BY JPAIS LEADERSHIP"

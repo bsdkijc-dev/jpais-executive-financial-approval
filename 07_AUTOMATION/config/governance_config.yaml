@@ -1,0 +1,72 @@
+# JPAIS Executive Financial Approval Governance Configuration v1.0
+# Status: PROVISIONAL (Pending Formal Leadership Approval)
+
+metadata:
+  agent_id: "JPAIS-GAA04"
+  agent_name: "Executive Financial Approval Intelligence Agent"
+  version: "1.0"
+  organisation: "Judicial Policy and AI System (JPAIS)"
+  operating_model: "Human-in-Command, Evidence-Based Decision Intelligence, Financial Prudence, Zero-Additional-Cost-First"
+  governance_status: "PROPOSED"
+
+status_labels:
+  - "VERIFIED"
+  - "APPROVED"
+  - "PROPOSED"
+  - "UNDER REVIEW"
+  - "INCOMPLETE"
+  - "NOT VERIFIED"
+  - "NOT APPLICABLE"
+
+divisions:
+  D01: "Strategic Planning & Institutional Development"
+  D02: "Programme & Project Management"
+  D03: "Finance, Budgeting & Resource Management"
+  D04: "Legal, Ethics & Regulatory Compliance"
+  D05: "Technology, AI & Infrastructure Engineering"
+  D06: "Data Governance & Knowledge Management"
+  D07: "Research, Policy & Evaluation"
+  D08: "Operations, Procurement & Administration"
+  D09: "Partnership, Funding & Business Development"
+  D10: "Monitoring, Evaluation, Risk & Internal Audit"
+
+expenditure_categories:
+  - "Programme budget request"
+  - "Activity budget request"
+  - "Research and policy development expenditure"
+  - "Technology and AI development expenditure"
+  - "Data infrastructure expenditure"
+  - "Training and capacity-building expenditure"
+  - "Operational expenditure"
+  - "Partnership and collaboration expenditure"
+  - "Procurement and professional service expenditure"
+  - "Budget amendment and additional funding request"
+
+required_documents:
+  standard:
+    - "Budget Proposal Form"
+    - "Itemised Cost Breakdown"
+    - "Strategic Alignment Statement"
+    - "Deliverables and Timeline Schedule"
+  conditional:
+    cost_evidence: "Verified Price Evidence / Vendor Quotes"
+    risk_assessment: "Risk & Compliance Self-Assessment"
+    vfm_analysis: "Zero-Cost / Open-Source Alternatives Analysis"
+    amendment_justification: "Variance & Amendment Justification (for amendments)"
+
+human_decision_outcomes:
+  - "APPROVED"
+  - "APPROVED WITH CONDITIONS"
+  - "APPROVED IN PRINCIPLE, SUBJECT TO SPECIFIED CONDITIONS"
+  - "APPROVED FOR A REDUCED SCOPE"
+  - "DEFERRED"
+  - "RETURNED FOR REVISION"
+  - "NOT APPROVED"
+
+agent_recommendations:
+  - "RECOMMEND APPROVAL"
+  - "RECOMMEND APPROVAL WITH CONDITIONS"
+  - "RECOMMEND REDUCED-SCOPE APPROVAL"
+  - "RECOMMEND DEFERRAL"
+  - "RETURN FOR REVISION"
+  - "DO NOT RECOMMEND"

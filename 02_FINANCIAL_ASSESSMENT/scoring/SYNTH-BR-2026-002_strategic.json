@@ -1,0 +1,11 @@
+{
+  "budget_request_id": "SYNTH-BR-2026-002",
+  "strategic_objective": "Publish peer-reviewed judicial policy synthesis supporting Supreme Court transparency.",
+  "strategic_alignment_score": 5,
+  "necessity_score": 4,
+  "strategic_value_rating": "High",
+  "urgency": "Medium",
+  "beneficiaries_count": 120,
+  "mandatory_commitment": false,
+  "gate_2_strategic_necessity": "PASS"
+}

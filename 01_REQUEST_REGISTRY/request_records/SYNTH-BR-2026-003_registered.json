@@ -1,0 +1,73 @@
+{
+  "budget_request_id": "SYNTH-BR-2026-003",
+  "is_synthetic": true,
+  "programme_id": "SYNTH-PROG-OPS-03",
+  "activity_id": "SYNTH-ACT-003",
+  "programme_title": "[SYNTHETIC] Proprietary Cloud AI API & SaaS Subscription Renewal",
+  "requesting_division": "D05",
+  "expenditure_category": "Procurement and professional service expenditure",
+  "strategic_objective": "Maintain external commercial cloud LLM API access for prototyping.",
+  "submission_date": "2026-12-05",
+  "requested_amount_idr": 48000000,
+  "proposed_funding_source": "Unidentified Operational Reserve",
+  "funding_source_status": "NOT VERIFIED",
+  "implementation_start": "2026-12-10",
+  "implementation_end": "2027-12-10",
+  "requested_decision_date": "2026-12-08",
+  "threshold_category": "THRESHOLD-04",
+  "mandatory_commitment": false,
+  "urgency": "Low",
+  "beneficiaries_count": 5,
+  "pre_committed": true,
+  "conflict_of_interest_declared": false,
+  "prior_approved_budget_idr": 24000000,
+  "recurring_annual_cost_idr": 48000000,
+  "open_source_alternative_evaluated": false,
+  "zero_cost_option_viable": true,
+  "procurement_method": "Unspecified Direct Card Charge",
+  "acceptance_criteria_defined": false,
+  "submitted_documents": [
+    "Budget Proposal Form",
+    "Itemised Cost Breakdown"
+  ],
+  "line_items": [
+    {
+      "item_id": "LI-006",
+      "description": "Miscellaneous cloud services and AI tokens",
+      "quantity": 0,
+      "unit": "lumpsum",
+      "unit_cost_idr": 36000000,
+      "total_cost_idr": 36000000,
+      "has_price_evidence": false,
+      "in_scope": true,
+      "is_recurring": true
+    },
+    {
+      "item_id": "LI-007",
+      "description": "Team catering and merchandise",
+      "quantity": 1,
+      "unit": "package",
+      "unit_cost_idr": 12000000,
+      "total_cost_idr": 12000000,
+      "has_price_evidence": false,
+      "in_scope": false,
+      "is_recurring": false
+    }
+  ],
+  "deliverables": [],
+  "dimension_scores": {
+    "strategic_alignment": 2,
+    "necessity_justification": 1,
+    "programme_technical_feasibility": 3,
+    "cost_reasonableness": 1,
+    "value_for_money": 1,
+    "expected_outputs_outcomes": 1,
+    "financial_sustainability": 1,
+    "legal_compliance_risk": 1,
+    "documentation_completeness": 1
+  },
+  "division_name": "Technology, AI & Infrastructure Engineering",
+  "registration_status": "UNDER REVIEW",
+  "human_approval_status": "PENDING HUMAN DECISION",
+  "governance_note": "PROVISIONAL: Registered by JPAIS-GAA04; not approved."
+}

@@ -1,0 +1,85 @@
+{
+  "budget_request_id": "SYNTH-BR-2026-004",
+  "is_synthetic": true,
+  "programme_id": "SYNTH-PROG-TRN-04",
+  "activity_id": "SYNTH-ACT-004",
+  "programme_title": "[SYNTHETIC] Judicial Data Governance & Privacy Compliance Workshop",
+  "requesting_division": "D06",
+  "expenditure_category": "Training and capacity-building expenditure",
+  "strategic_objective": "Train judicial researchers on P1-P5 data classification and anonymisation SOPs.",
+  "submission_date": "2026-12-06",
+  "requested_amount_idr": 9500000,
+  "proposed_funding_source": "Training Allocation (Provisional)",
+  "funding_source_status": "VERIFIED",
+  "implementation_start": "2027-01-20",
+  "implementation_end": "2027-02-15",
+  "requested_decision_date": "2027-01-05",
+  "threshold_category": "THRESHOLD-01",
+  "mandatory_commitment": true,
+  "urgency": "High",
+  "beneficiaries_count": 40,
+  "pre_committed": false,
+  "conflict_of_interest_declared": false,
+  "prior_approved_budget_idr": 9500000,
+  "recurring_annual_cost_idr": 0,
+  "open_source_alternative_evaluated": true,
+  "zero_cost_option_viable": false,
+  "procurement_method": "Internal Venue + Certified Trainer Honorarium",
+  "acceptance_criteria_defined": true,
+  "submitted_documents": [
+    "Budget Proposal Form",
+    "Itemised Cost Breakdown",
+    "Strategic Alignment Statement",
+    "Deliverables and Timeline Schedule",
+    "Verified Price Evidence / Vendor Quotes",
+    "Risk & Compliance Self-Assessment",
+    "Zero-Cost / Open-Source Alternatives Analysis"
+  ],
+  "line_items": [
+    {
+      "item_id": "LI-008",
+      "description": "External Data Protection Specialist Honorarium (2 Sessions)",
+      "quantity": 2,
+      "unit": "session",
+      "unit_cost_idr": 3500000,
+      "total_cost_idr": 7000000,
+      "has_price_evidence": true,
+      "in_scope": true,
+      "is_recurring": false
+    },
+    {
+      "item_id": "LI-009",
+      "description": "Printed Training Handbooks & Compliance Checklists",
+      "quantity": 50,
+      "unit": "copy",
+      "unit_cost_idr": 50000,
+      "total_cost_idr": 2500000,
+      "has_price_evidence": true,
+      "in_scope": true,
+      "is_recurring": false
+    }
+  ],
+  "deliverables": [
+    {
+      "deliverable_id": "DEL-004",
+      "description": "40 researchers certified in JPAIS P1-P5 classification and anonymisation",
+      "measurable_kpi": ">= 90% post-training assessment pass rate",
+      "due_date": "2027-02-10"
+    }
+  ],
+  "dimension_scores": {
+    "strategic_alignment": 5,
+    "necessity_justification": 5,
+    "programme_technical_feasibility": 5,
+    "cost_reasonableness": 4,
+    "value_for_money": 5,
+    "expected_outputs_outcomes": 5,
+    "financial_sustainability": 5,
+    "legal_compliance_risk": 5,
+    "documentation_completeness": 5
+  },
+  "division_name": "Data Governance & Knowledge Management",
+  "registration_status": "UNDER REVIEW",
+  "human_approval_status": "PENDING HUMAN DECISION",
+  "governance_note": "PROVISIONAL: Registered by JPAIS-GAA04; not approved."
+}

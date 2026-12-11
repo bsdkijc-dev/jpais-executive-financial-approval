@@ -1,0 +1,35 @@
+{
+  "decision_record_id": "DR-SYNTH-BR-2026-002",
+  "budget_request_id": "SYNTH-BR-2026-002",
+  "programme_id": "SYNTH-PROG-RES-02",
+  "activity_id": "SYNTH-ACT-002",
+  "requesting_division": "D07",
+  "requested_amount_idr": 12000000,
+  "assessed_amount_idr": 12000000.0,
+  "recommended_amount_idr": 12000000.0,
+  "approved_amount_idr": null,
+  "committed_amount_idr": 0.0,
+  "actual_expenditure_idr": 0.0,
+  "agent_recommendation": "RECOMMEND APPROVAL WITH CONDITIONS",
+  "decision": "PENDING HUMAN DECISION",
+  "decision_rationale": "",
+  "decision_maker": "",
+  "authority_reference": "THRESHOLD-02 (TO BE DETERMINED BY JPAIS LEADERSHIP)",
+  "decision_date": "",
+  "conditions": [
+    "Missing Verified Price Evidence / Vendor Quotes.",
+    "Missing Zero-Cost / Open-Source Alternatives Analysis."
+  ],
+  "review_requirements": "Post-approval milestone and expenditure verification per FIN-SOP-005.",
+  "validity_period": "TO BE SPECIFIED BY DECISION-MAKER",
+  "supporting_documents": [
+    "Budget Proposal Form",
+    "Itemised Cost Breakdown",
+    "Strategic Alignment Statement",
+    "Deliverables and Timeline Schedule",
+    "Risk & Compliance Self-Assessment"
+  ],
+  "version": "1.0",
+  "gate_8_human_decision": "PENDING HUMAN DECISION",
+  "gate_9_expenditure_clearance": "NOT CLEARED FOR EXPENDITURE"
+}

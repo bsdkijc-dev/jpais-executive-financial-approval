@@ -1,0 +1,15 @@
+[
+  {
+    "finding_id": "SYNTH-BR-2026-002-RF-04",
+    "budget_request_id": "SYNTH-BR-2026-002",
+    "rule_id": "RF-04",
+    "description": "Missing price evidence",
+    "severity": "MEDIUM",
+    "evidence": "Line item LI-005 ('Stakeholder Validation Roundtable Logistics (Hybrid)') lacks price evidence.",
+    "financial_implications": "Unverified 5,000,000 IDR.",
+    "risk_implications": "Cost overestimation risk.",
+    "required_action": "Attach verifiable price evidence before Gate 4 clearance.",
+    "responsible_function": "Requesting Division",
+    "resolution_status": "OPEN"
+  }
+]

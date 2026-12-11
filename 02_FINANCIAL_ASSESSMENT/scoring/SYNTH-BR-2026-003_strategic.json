@@ -1,0 +1,11 @@
+{
+  "budget_request_id": "SYNTH-BR-2026-003",
+  "strategic_objective": "Maintain external commercial cloud LLM API access for prototyping.",
+  "strategic_alignment_score": 2,
+  "necessity_score": 1,
+  "strategic_value_rating": "Low",
+  "urgency": "Low",
+  "beneficiaries_count": 5,
+  "mandatory_commitment": false,
+  "gate_2_strategic_necessity": "FAIL"
+}

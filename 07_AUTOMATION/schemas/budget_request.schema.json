@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JPAIS Budget Request Schema v1.0",
+  "type": "object",
+  "required": [
+    "budget_request_id",
+    "programme_id",
+    "activity_id",
+    "programme_title",
+    "requesting_division",
+    "expenditure_category",
+    "submission_date",
+    "requested_amount_idr",
+    "proposed_funding_source",
+    "funding_source_status",
+    "implementation_start",
+    "implementation_end",
+    "requested_decision_date",
+    "threshold_category",
+    "line_items",
+    "deliverables",
+    "submitted_documents"
+  ],
+  "properties": {
+    "budget_request_id": {"type": "string"},
+    "programme_id": {"type": "string"},
+    "activity_id": {"type": "string"},
+    "programme_title": {"type": "string"},
+    "requesting_division": {"type": "string"},
+    "expenditure_category": {"type": "string"},
+    "submission_date": {"type": "string"},
+    "requested_amount_idr": {"type": "number", "minimum": 0},
+    "proposed_funding_source": {"type": "string"},
+    "funding_source_status": {"type": "string", "enum": ["VERIFIED", "NOT VERIFIED", "PROPOSED"]},
+    "implementation_start": {"type": "string"},
+    "implementation_end": {"type": "string"},
+    "requested_decision_date": {"type": "string"},
+    "threshold_category": {"type": "string"},
+    "is_synthetic": {"type": "boolean"},
+    "line_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["item_id", "description", "quantity", "unit", "unit_cost_idr", "total_cost_idr", "has_price_evidence", "in_scope"],
+        "properties": {
+          "item_id": {"type": "string"},
+          "description": {"type": "string"},
+          "quantity": {"type": "number", "minimum": 0},
+          "unit": {"type": "string"},
+          "unit_cost_idr": {"type": "number", "minimum": 0},
+          "total_cost_idr": {"type": "number", "minimum": 0},
+          "has_price_evidence": {"type": "boolean"},
+          "in_scope": {"type": "boolean"},
+          "is_recurring": {"type": "boolean"}
+        }
+      }
+    },
+    "deliverables": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["deliverable_id", "description", "measurable_kpi", "due_date"],
+        "properties": {
+          "deliverable_id": {"type": "string"},
+          "description": {"type": "string"},
+          "measurable_kpi": {"type": "string"},
+          "due_date": {"type": "string"}
+        }
+      }
+    },
+    "submitted_documents": {
+      "type": "array",
+      "items": {"type": "string"}
+    }
+  }
+}

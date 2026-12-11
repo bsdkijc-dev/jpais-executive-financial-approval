@@ -1,0 +1,83 @@
+{
+  "budget_request_id": "SYNTH-BR-2026-002",
+  "is_synthetic": true,
+  "programme_id": "SYNTH-PROG-RES-02",
+  "activity_id": "SYNTH-ACT-002",
+  "programme_title": "[SYNTHETIC] Judicial Contempt-of-Court & Transparency Policy Monograph",
+  "requesting_division": "D07",
+  "expenditure_category": "Research and policy development expenditure",
+  "strategic_objective": "Publish peer-reviewed judicial policy synthesis supporting Supreme Court transparency.",
+  "submission_date": "2026-12-03",
+  "requested_amount_idr": 12000000,
+  "proposed_funding_source": "Research Grant Pool (Provisional)",
+  "funding_source_status": "VERIFIED",
+  "implementation_start": "2027-01-05",
+  "implementation_end": "2027-03-31",
+  "requested_decision_date": "2026-12-20",
+  "threshold_category": "THRESHOLD-02",
+  "mandatory_commitment": false,
+  "urgency": "Medium",
+  "beneficiaries_count": 120,
+  "pre_committed": false,
+  "conflict_of_interest_declared": false,
+  "prior_approved_budget_idr": 12000000,
+  "recurring_annual_cost_idr": 0,
+  "open_source_alternative_evaluated": true,
+  "zero_cost_option_viable": true,
+  "procurement_method": "Open-Source Publishing & Peer Review Workshop",
+  "acceptance_criteria_defined": true,
+  "submitted_documents": [
+    "Budget Proposal Form",
+    "Itemised Cost Breakdown",
+    "Strategic Alignment Statement",
+    "Deliverables and Timeline Schedule",
+    "Risk & Compliance Self-Assessment"
+  ],
+  "line_items": [
+    {
+      "item_id": "LI-004",
+      "description": "External Legal Copy-Editing & Bilingual Proofreading",
+      "quantity": 1,
+      "unit": "package",
+      "unit_cost_idr": 7000000,
+      "total_cost_idr": 7000000,
+      "has_price_evidence": true,
+      "in_scope": true,
+      "is_recurring": false
+    },
+    {
+      "item_id": "LI-005",
+      "description": "Stakeholder Validation Roundtable Logistics (Hybrid)",
+      "quantity": 1,
+      "unit": "event",
+      "unit_cost_idr": 5000000,
+      "total_cost_idr": 5000000,
+      "has_price_evidence": false,
+      "in_scope": true,
+      "is_recurring": false
+    }
+  ],
+  "deliverables": [
+    {
+      "deliverable_id": "DEL-002",
+      "description": "Open-access bilingual policy monograph and Kaggle/GitHub dataset card",
+      "measurable_kpi": "1 peer-reviewed monograph + 1 P1-approved public dataset",
+      "due_date": "2027-03-15"
+    }
+  ],
+  "dimension_scores": {
+    "strategic_alignment": 5,
+    "necessity_justification": 4,
+    "programme_technical_feasibility": 4,
+    "cost_reasonableness": 3,
+    "value_for_money": 4,
+    "expected_outputs_outcomes": 4,
+    "financial_sustainability": 4,
+    "legal_compliance_risk": 4,
+    "documentation_completeness": 3
+  },
+  "division_name": "Research, Policy & Evaluation",
+  "registration_status": "UNDER REVIEW",
+  "human_approval_status": "PENDING HUMAN DECISION",
+  "governance_note": "PROVISIONAL: Registered by JPAIS-GAA04; not approved."
+}
